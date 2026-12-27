@@ -4,6 +4,8 @@
 
 The method starts from the exponential smoothing in [Pintz and Althöfer, §4](https://arxiv.org/pdf/2610.15559#page=5). The extra question is what happens to a *product of two differently translated spectra*. There are three operations to justify together. The rational parts of two overlapping arcs must match exactly. The remaining local factors must give the correct average even at primes dividing the target or at prime-power moduli. Finally the interval on which we count the first prime must be allowed to depend on the target. The argument gives a common exceptional set for polynomially many local tests.
 
+The [companion note](Resonance.md) treats each real frequency and determines the sharp transition for using the rational main term below.
+
 ## 1. Statement
 
 Write $e(t)=\exp(2\pi i t)$ and let $X$ be a large positive integer. All sums over $N$ below are over even $N\in[X,2X]$. For an interval $I\subset[0,N]$ put

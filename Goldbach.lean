@@ -58,3 +58,5 @@ public import Harmonic
 public import RepeatBudget
 public import Shifted
 public import Matched
+public import DefantWindow
+public import Resonance

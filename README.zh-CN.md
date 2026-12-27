@@ -10,6 +10,8 @@
 
 [两份平移频谱的乘积](ShiftedGoldbach.md)允许每个偶数单独选择计数区间。采用 [OpenAI 定理 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf)的狄利克雷情形，13 个公开问题的相应结论在共同的 $O(\sqrt X\log^C X)$ 例外集外成立。同一对素数的四个邻数可筛到 $N$ 的固定正次幂，例外为 $O_\epsilon(X^{1/2+\epsilon})$。文中另给例外集较大的第二条路线。[圆周估计 Lean](Shifted.lean) · [局部恒等式](Matched.lean) · [算术核验](verify_shifted.py)
 
+[分母的精确门槛](Resonance.md)给出每个固定实频率的公式，主项采用邻近的低分母有理数。在同一假设下，直接采用原有理主项可以统一处理 $X^{3/4-\epsilon}$ 以内的分母。对任何固定的 $B$，扩大到 $X^{3/4}/(\log X)^B$ 便有**无条件反例**。奇素数连乘积决定过渡位置及临界点。[局部均方与邻近分数的 Lean 证明](Resonance.lean) · [精确检查](verify_resonance.py)
+
 ## 在同一对素数上同时筛选
 
 对几乎所有偶数，同一批中段素数对可以同时满足两个前驱数的奇平方因子限制、四个邻数的筛选，以及两素数乘积减一的平方因子限制。[联合估计](Contact.md)与[三种能量展开式](PairEnergy.md)允许共同的例外集，在 $[X,2X]$ 内至多 $O_A(X/\log^A X)$，其中 $A$ 是任意固定正数。满足文中整除条件时，模 2、3、4 的精确计数律及[抛物线恒等式](PairEnergy.lean)在例外集内也成立。[算术证明](Contact.lean) · [有限筛](ContactSieve.lean) · [重跑检查](verify_contact.py)
@@ -34,7 +36,7 @@
 
 ## 最大素因子的立方
 
-[Defant 猜想 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12)涉及每一个大于 1 的纪录 $n$ 及其最大素因子 $p$。[全范围论证](DEFANT-CUBE-RH.md)使用[经典黎曼猜想这一外部输入](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)，推出 $p^3\nmid n$。[独立论证](DEFANT-CUBE.md)在不用 RH 的情况下覆盖所有 $r\le22$，也覆盖 $p\le3\cdot10^9$ 的全部阶数。[列明两个输入的 Lean 归约](DefantCube.lean) · [整数检查](check_defant_cube.cpp) · [三素数积的更短区间](PRIME-PRODUCT-WINDOWS.md)
+**在任何正整数阶下，最大素因子的立方都不整除纪录数。** [Defant 猜想 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12) 的[无条件证明](DEFANT-CUBE-UNCONDITIONAL.md)还给出更强的结论。当 $p\ge3\cdot10^9$ 时，全部重复因子的乘积 $n/\operatorname{rad}(n)<p^2$。关键是找到一个短区间，其中既有整除纪录数的素数，也有不整除它的素数。[Lean 证明](DefantWindow.lean)明确保留了两项外部输入，即[解析构造](DEFANT-CUBE.md)和新窗口论证，以及[有限整数核验](check_defant_cube.cpp)。[数值余量](verify_defant_window.py) · [用 RH 的独立证明](DEFANT-CUBE-RH.md) · [三素数积的更短区间](PRIME-PRODUCT-WINDOWS.md)
 
 ## 哪些乘积一定是纪录
 

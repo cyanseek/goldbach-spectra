@@ -1,5 +1,7 @@
 # The largest-prime cube in sparsely Schemmel totient numbers
 
+See also the [unconditional proof for every order](DEFANT-CUBE-UNCONDITIONAL.md) using a mixed interval of primes.
+
 Let $B_r$ consist of the positive integers with no prime divisor at most $r$.
 For $n\in B_r$, write $S_r(n)=n\prod_{\ell\mid n}(1-r/\ell)$, the product
 over distinct prime divisors. A positive integer $n\in B_r$ belongs to $F_r$

@@ -12,6 +12,8 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 The [two translated spectra](ShiftedGoldbach.md) give a uniform second moment for a rational phase and intervals chosen separately for each target. With the Dirichlet case of [OpenAI, Theorem 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf), thirteen public comparisons hold outside $O(\sqrt X\log^C X)$ targets, and four neighbours of a single pair can be sifted up to a power of $N$ outside $O_\epsilon(X^{1/2+\epsilon})$ targets. A second route to the comparisons uses a larger exceptional set. [Circle estimate in Lean](Shifted.lean) · [Exact local identity](Matched.lean) · [Arithmetic checks](verify_shifted.py)
 
+The [sharp denominator threshold](Resonance.md) extends the formula to every fixed real frequency by choosing a nearby rational. For the original rational main term, denominators up to $X^{3/4-\epsilon}$ are admissible under the same hypothesis. For every fixed $B$ the range $X^{3/4}/(\log X)^B$ fails **unconditionally**. A primorial product gives the transition including the endpoint. [Local mean square and nearby fractions in Lean](Resonance.lean) · [Exact checks](verify_resonance.py)
+
 ## Several tests on the same Goldbach pair
 
 For almost every even target one can impose squarefree conditions on both predecessors, sieve four neighbours and avoid square divisors of the product minus one, **all on the same central pairs**. [The joint estimate](Contact.md) and [three pair-energy expansions](PairEnergy.md) allow a common exceptional set of size $O_A(X/\log^A X)$ in $[X,2X]$ for any fixed $A$. The exact laws at moduli 2, 3 and 4 under the stated divisibility conditions, and the [parabolic identity](PairEnergy.lean), hold even on the exceptional set. [Arithmetic](Contact.lean) · [Finite sieve](ContactSieve.lean) · [Checks](verify_contact.py)
@@ -36,7 +38,7 @@ An [upper bound by order reversal](VCBounds.md) gives $\log F(x)\ll(\log x)^{0.2
 
 ## The cube of the largest prime factor
 
-[Defant's Conjecture 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12) concerns every record $n>1$ with largest prime factor $p$. [The full-range argument](DEFANT-CUBE-RH.md) excludes $p^3\mid n$ using classical RH as an [external input](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). [The independent argument](DEFANT-CUBE.md) covers every $r\le22$ and also every $p\le3\cdot10^9$ without RH. [Lean reduction with explicit inputs](DefantCube.lean) · [Finite test](check_defant_cube.cpp) · [Shorter prime-product intervals](PRIME-PRODUCT-WINDOWS.md)
+**The cube of the largest prime never divides a record, at any order.** The [unconditional proof](DEFANT-CUBE-UNCONDITIONAL.md) of [Defant's Conjecture 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12) gives more for $p\ge3\cdot10^9$. The product of all repeated factors $n/\operatorname{rad}(n)$ is then less than $p^2$. A short interval containing both present and missing primes makes the exchanges possible. The [Lean proof](DefantWindow.lean) exposes two external inputs, the [analytic construction](DEFANT-CUBE.md) with the new interval argument and the [finite check](check_defant_cube.cpp). [Numerical bounds](verify_defant_window.py) · [Independent route using RH](DEFANT-CUBE-RH.md) · [Shorter prime-product intervals](PRIME-PRODUCT-WINDOWS.md)
 
 ## Which products are records?
 

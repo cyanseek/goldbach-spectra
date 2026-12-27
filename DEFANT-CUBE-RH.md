@@ -1,5 +1,7 @@
 # Three primes close to a cube and Defant's second conjecture
 
+See also the [unconditional proof for every order](DEFANT-CUBE-UNCONDITIONAL.md) using a mixed interval of primes.
+
 **Dependency.** The analytic argument below uses the classical Riemann
 hypothesis for $\zeta(s)$ (RH). It requires no assertion about Dirichlet
 $L$-functions. For the external status of this input, see the
