@@ -6,6 +6,12 @@
 
 [两种构造与证明](Seams.md)给出用 OpenAI 新框架的不相交取值窗口计算有序素数对个数的方法。另有一条独立的经典解析证明。对 $q=2^s\ge64$，只用 $q/8$ 个奇本原特征、高度不超过 $4s+44$ 的非平凡零点，可同时恢复所有和不超过 $q/12$ 的**每一对素数**。各特征共有的加法项经投影抵消。[两份](SeamCount.lean) [Lean 证明](QuarterZeros.lean)覆盖有限转换，解析估计和上同调输入另列。[区间核验数据](sector-results.json) · [复现脚本](certify_sector.py)
 
+## 零点高度和特征数量
+
+* **高度 8，无需 GRH。** 对每个 $q=2^s\ge64$，同一组 $q/8$ 个特征可恢复到 $q/8$ 的全部素数和有序素数对。[高斯测试](Gaussian.md)引入逆剩余类，[二元联立的 Lean 证明](Reflected.lean)将它消去。对模数 64、128、256、512 的[区间核验](verify_gaussian.py)直接包围 [775 个零点](gaussian-results.json)。
+* **高度低于 1。** 当 $s\ge6000$ 时，[正平移](GaussianBarrier.md)把恢复到 $q/2^{20}$ 所需的高度降到 $19/20$。若增长指数和整条临界带上的绝对尾界满足文中条件，调和测度给出高度必须大于 $0.64$ 的限制。[常数复核](verify_band.py)
+* **减少特征数。** [单一实测试](Aliasing.md)以 $O(q/\log q)$ 个特征、$O(\log q)$ 高度和每包 $O(\log q)$ 位精度恢复到 $q$。匹配的下界适用于独立二值标签模型。[有限解码检验](verify_alias.py)
+
 ## 移动区间和局部限制
 
 [两份平移频谱的乘积](ShiftedGoldbach.md)允许每个偶数单独选择计数区间。采用 [OpenAI 定理 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf)的狄利克雷情形，13 个公开问题的相应结论在共同的 $O(\sqrt X\log^C X)$ 例外集外成立。同一对素数的四个邻数可筛到 $N$ 的固定正次幂，例外为 $O_\epsilon(X^{1/2+\epsilon})$。文中另给例外集较大的第二条路线。[圆周估计 Lean](Shifted.lean) · [局部恒等式](Matched.lean) · [算术核验](verify_shifted.py)
@@ -50,7 +56,7 @@ $x+y$ 和 $xy$ 能同时都是稀疏欧拉函数纪录吗？**不能。** 这回
 
 ## 第三个连续素数窗口
 
-同一篇论文的[第 7 问后半](https://arxiv.org/pdf/1907.09923#page=20)得到肯定答案。集合 $Y_3$ 无限。[证明](ThirdWindow.md)还给出 $X$ 以内至多 $O(X^{2/3})$ 个例外起点。[Lean](ThirdWindow.lean)覆盖无限性和分段求和前的有限估计。前半问要求 $Y_2$ 对每个起点都成立，仍未解决。
+同一篇论文的[第 7 问后半](https://arxiv.org/pdf/1907.09923#page=20)得到肯定答案。集合 $Y_3$ 无限。[原证明](ThirdWindow.md)给出 $X$ 以内至多 $O(X^{2/3})$ 个例外起点，[平方窗口](Holes.md#a-square-window-for-one-omission)进一步收紧到 $O(\sqrt X)$。[Lean](ThirdWindow.lean)覆盖无限性和分段求和前的有限估计。前半问要求 $Y_2$ 对每个起点都成立，仍未解决。
 
 ## 从选模数得到的计数结果
 

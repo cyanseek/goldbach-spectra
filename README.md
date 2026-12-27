@@ -8,6 +8,12 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 [The two constructions and their proofs](Seams.md) extract the ordered representation count from disjoint arithmetic windows in the new OpenAI framework. Independently, for $q=2^s\ge64$, the nontrivial zeros through height $4s+44$ of just $q/8$ odd primitive characters recover **every pair** for all sums up to $q/12$. A common additive term disappears under projection. The [Lean](SeamCount.lean) [proofs](QuarterZeros.lean) handle the finite transfer, with the analytic estimates and cohomology inputs identified separately. [Interval certificates](sector-results.json) · [Reproduce](certify_sector.py)
 
+## How low can the zeros be?
+
+* **Height 8, with no GRH.** For every $q=2^s\ge64$ the same $q/8$ characters recover all primes and ordered pairs through $q/8$. A [Gaussian test](Gaussian.md) introduces an inverse residue. A [two-equation decoder in Lean](Reflected.lean) removes it. [Interval checks](verify_gaussian.py) cover $q=64,128,256,512$ with [775 directly enclosed zeros](gaussian-results.json).
+* **Below height 1.** [Positive translates](GaussianBarrier.md) give height $19/20$ through $q/2^{20}$ for $s\ge6000$. A harmonic-measure bound rules out height at most $0.64$ under the stated polynomial growth and uniform absolute tail requirements. [Constant checks](verify_band.py)
+* **Fewer characters.** To recover through $q$, [one real test](Aliasing.md) needs $O(q/\log q)$ characters, height $O(\log q)$ and $O(\log q)$ bits per packet. The lower bound is for independent binary labels. [Finite decoding checks](verify_alias.py)
+
 ## Moving intervals and local restrictions
 
 The [two translated spectra](ShiftedGoldbach.md) give a uniform second moment for a rational phase and intervals chosen separately for each target. With the Dirichlet case of [OpenAI, Theorem 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf), thirteen public comparisons hold outside $O(\sqrt X\log^C X)$ targets, and four neighbours of a single pair can be sifted up to a power of $N$ outside $O_\epsilon(X^{1/2+\epsilon})$ targets. A second route to the comparisons uses a larger exceptional set. [Circle estimate in Lean](Shifted.lean) · [Exact local identity](Matched.lean) · [Arithmetic checks](verify_shifted.py)
@@ -52,7 +58,7 @@ Can $x+y$ and $xy$ both be sparsely totient? **No.** This answers [Das, Eyyunni 
 
 ## Infinitely many values in the third prime window
 
-For the second part of [Question 7 in the same paper](https://arxiv.org/pdf/1907.09923#page=20), the answer is **yes**. The set $Y_3$ is infinite. [The proof](ThirdWindow.md) gives at most $O(X^{2/3})$ exceptional starting primes through $X$. [Lean](ThirdWindow.lean) proves infinitude and a finite bound before dyadic summation. The first part, about every starting prime for $Y_2$, remains open in this work.
+For the second part of [Question 7 in the same paper](https://arxiv.org/pdf/1907.09923#page=20), the answer is **yes**. The set $Y_3$ is infinite. [The original proof](ThirdWindow.md) gives $O(X^{2/3})$ exceptional starting primes through $X$, improved to $O(\sqrt X)$ by the [square window](Holes.md#a-square-window-for-one-omission). [Lean](ThirdWindow.lean) proves infinitude and a finite bound before dyadic summation. The first part, about every starting prime for $Y_2$, remains open in this work.
 
 ## A related counting result
 

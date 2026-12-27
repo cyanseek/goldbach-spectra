@@ -491,3 +491,14 @@ import Goldbach
 #print axioms Resonance.nearby
 #print axioms Resonance.separation
 #print axioms Resonance.obstruction
+#print axioms Reflected.eliminate
+#print axioms Reflected.condition
+#print axioms Reflected.condition_height_eight
+#print axioms Reflected.stable
+#print axioms Reflected.height_eight_budget
+#print axioms Reflected.positive_translate_budget
+#print axioms Reflected.classify
+#print axioms Reflected.combine
+#print axioms Reflected.row
+#print axioms Reflected.decision
+#print axioms Reflected.recover_all
