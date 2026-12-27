@@ -1,5 +1,5 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-709e5da71d701bb20829eb66b7ed3ceaf2170a774b464a9308a7d4d32fbebc5d  Audit.lean
+483f330c449d1df5e979de7d69fe1572f38bdbcca2bc28df0e5a7ac31f86aa89  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
@@ -9,7 +9,7 @@ e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbac
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-43994b6c96c446cd267ebb33c5e38f787fa142d1b6af9e2254d1648c849777bd  Goldbach.lean
+d4355fc9596263145e7c94267f6ac90d34d8be2d749681a0c3f34a79666337bc  Goldbach.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
 2ea7572577d598ab23dbf2c77aa55aa7915b239a1ed0fcaf8970525d7cb83333  OddPair.lean
@@ -26,6 +26,7 @@ e2a812f37ac95217b36d5cbf9b0dce440b3d3845776f0cc9e7a874dc376f0c7b  ShortSieve.lea
 0ee6393cfa78343460aa6be675f354a86b75b9cc4efd97bd3782fc53f69d2a70  SparseCount.lean
 efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.lean
 5e6320969e8f4d80c4043aee65c97665f2db7467d0e8b33a8976884401e921d8  SumProduct.lean
+5a8a5d28d217da85d2aa2733845a99b8fa5ab62f66833003a6d797121321ee7f  ThirdWindow.lean
 'Capacity.monic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.insert_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -238,3 +239,12 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'SumProduct.no_sum_product' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SumProduct.last_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SumProduct.question_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.clusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.value_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.question_seven_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdWindow.exception_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

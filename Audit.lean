@@ -212,3 +212,12 @@ import Goldbach
 #print axioms SumProduct.no_sum_product
 #print axioms SumProduct.last_iff
 #print axioms SumProduct.question_eight
+#print axioms ThirdWindow.prime
+#print axioms ThirdWindow.inc
+#print axioms ThirdWindow.clusters
+#print axioms ThirdWindow.shift
+#print axioms ThirdWindow.third
+#print axioms ThirdWindow.value_large
+#print axioms ThirdWindow.question_seven_second
+#print axioms ThirdWindow.telescope
+#print axioms ThirdWindow.exception_bound

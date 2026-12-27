@@ -25,3 +25,4 @@ public import Exchange
 public import RecordOverlap
 public import RecordCases
 public import SumProduct
+public import ThirdWindow
