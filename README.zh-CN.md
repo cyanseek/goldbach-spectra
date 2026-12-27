@@ -10,6 +10,12 @@
 
 **对任意正整数 $r$ 和素数 $p$，$p^2$ 都不是第 $r$ 阶稀疏 Schemmel 纪录。** 这证明了 [Defant 2015 年的猜想 1](https://math.colgate.edu/`integers/p18/p18.pdf#page=8)。[证明](DefantSquare.md)构造一个更大的半素数，其函数值不升。[素数区间引理](DefantPrime.lean)和[全称命题](DefantSquare.lean)均在 Lean 内完成。原文已排除三次及以上幂。[有限独立检查](verify_defant.py)
 
+## 稀疏欧拉函数纪录的最大素因子
+
+[证明与推广](PrimeCap.md) · [确定性构造](CubeSwitch.md) · [等和交换](Switches.md) · [傅里叶论证](RecordCount.md) · [有理数检查](verify_cap.py)
+
+最大素因子除以 $\log n$ 的聚点恰为 $[1,2]$。固定 $R=n/\operatorname{rad}(n)$ 时，区间为 $[1,1+1/R]$。第二大素因子、最小缺失素数除以 $\log n$ 都趋于 1。由此在没有平衡半素数附加假设的情形下得到 [Masser 与 Shiu 1986 年附录](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=19)的 (A.2) 与 (A.3)。这里给出纸面证明，并用 [Lean 验证有限步骤](PrimeCap.lean)，包括从两次比较推出所有素因子的上界。
+
 ## 稀疏欧拉函数纪录的和积问题
 
 $x+y$ 和 $xy$ 能同时都是稀疏欧拉函数纪录吗？**不能。** 这回答了 [Das、Eyyunni 和 Patil 的第 8 问](https://arxiv.org/pdf/1907.09923#page=20)，适用于原题的整个集合 $N_1$。设 $z=xy$，将它的每个不同素因子各去掉一次。剩下的数必须既小于 2310 又至少是 2310，矛盾。[完整 Lean 证明](SumProduct.lean)还得到更一般的两个纪录间的限制。[推导全文](SumProduct.md) · [有限整数交叉检查](verify_sum_product.py)

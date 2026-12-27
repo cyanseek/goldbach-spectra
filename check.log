@@ -1,5 +1,5 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-591b639c4de799025c66103d09022366cd7ee96d6c1296fd43cbabdc9877f762  Audit.lean
+3a2c5f819ce846c1c8648f72748e36a031ba53dcd613123ff69b8af2cbb1787f  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
@@ -12,18 +12,21 @@ e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbac
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-89bf48e06b329a2103a193bd9cedacd1a83fb99f93b489afa872d921fea3bade  Goldbach.lean
+8c8e206a11a55225bd3aeefd34472fab087bb0f398bab03fc95becbcc4df5e18  Goldbach.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
 2ea7572577d598ab23dbf2c77aa55aa7915b239a1ed0fcaf8970525d7cb83333  OddPair.lean
 77392c62bf24520303a06fa92bb7e628464762aff1eb1d0da10b9baef142c632  OneSample.lean
 04b4cbd499c5fc120c779647bd34f00d330ed835764bea7e00dd22793607bb39  PowerFilter.lean
+1f7dc1bb2c40c13a67eee9d0cfa5989102ca8cfc54fef78cb4d5026b41e95350  PrimeCap.lean
 152765f538e735091a6389b524e5eada9944121514711f7258b98c6cd0814378  PrimeEntropy.lean
+c45a0bdcf132ad03ccf0d912a88ca7e51bdb5f2972c5c28ded646b2f6bfd3f92  PrimeSwitch.lean
 ec4592299b8de46a9c7e613549383f66f5d7a29d790dac442ca8c0b1614a7c95  Profiles.lean
 a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
 1b6fa8c322a1d751862f918e45460e0434cfdb27c8d1076fba5fa307bfdfa55f  QuarterZeros.lean
 9ad5954b2baab238bb5f04b95dd68ec54b88ddd00681a632da6b90ae48ded5de  RecordCases.lean
 cc43b8b9e4323dedc4b7a5d5d1427b06dd59eec4fd8a9d2ead3e8b29d9dc998c  RecordCodes.lean
+17c03b4feb6d1ca02ba1667ac31766cac66ee5129717ea6a4f2e1d2cea8dbff4  RecordCost.lean
 53a6c42cad44f7e49630c390ee566065a4013fb6b977e1e10a9607d126be78f6  RecordOverlap.lean
 bd22c30635d1daa4c83b3bd1120e78c803ebf344a1b55df29bad3245859d76c1  SeamCount.lean
 e2a812f37ac95217b36d5cbf9b0dce440b3d3845776f0cc9e7a874dc376f0c7b  ShortSieve.lean
@@ -284,3 +287,34 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'Defant.descend_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Defant.no_prime_square' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Defant.no_proper_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCost.mul_product_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCost.prod_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCost.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCost.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCost.compensate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCost.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCost.density_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCost.one_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.equal_sum_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.single_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.quartet_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.prime_quartet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.pick_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.Pick.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.pick_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.Chain.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.Chain.strict_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.Chain.strict_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.Schedule.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.Schedule.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.Schedule.shifted_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSwitch.Schedule.shifted_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCap.erase_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCap.penalty_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCap.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCap.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCap.all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCap.square_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCap.remove_added' depends on axioms: [propext, Classical.choice, Quot.sound]

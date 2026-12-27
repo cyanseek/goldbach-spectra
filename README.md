@@ -12,6 +12,12 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 **No prime square is a record for any order $r\ge1$.** This proves [Defant's Conjecture 1 (2015)](https://math.colgate.edu/`integers/p18/p18.pdf#page=8). The [proof](DefantSquare.md) constructs a larger semiprime with no greater cost. Both the [prime interval lemma](DefantPrime.lean) and the [universal theorem](DefantSquare.lean) are proved in Lean. Higher powers were already excluded in the original paper. [Cross-check](verify_defant.py)
 
+## The largest prime of a sparsely totient integer
+
+[Proof and generalization](PrimeCap.md) · [Deterministic exchanges](CubeSwitch.md) · [Equal sums](Switches.md) · [Fourier argument](RecordCount.md) · [Arithmetic checks](verify_cap.py)
+
+The limit points of $P_1(n)/\log n$ form $[1,2]$. For fixed $R=n/\operatorname{rad}(n)$ the interval is $[1,1+1/R]$. The second largest prime factor and the smallest missing prime both have ratio tending to 1. This yields (A.2) and (A.3) of [Masser and Shiu (1986)](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=19) without their additional hypothesis on balanced semiprimes. These are paper proofs with [finite Lean checks](PrimeCap.lean) including a reduction to two explicit totient comparisons.
+
 ## A negative answer to a sum-product question
 
 Can $x+y$ and $xy$ both be sparsely totient? **No.** This answers [Das, Eyyunni and Patil, Question 8](https://arxiv.org/pdf/1907.09923#page=20) for their full set $N_1$. The [complete Lean proof](SumProduct.lean) gives a stronger obstruction for any two records. The key quantity $xy/\operatorname{rad}(xy)$ would have to be both below 2310 and at least 2310. [Proof in five sections](SumProduct.md) · [Independent finite checks](verify_sum_product.py)

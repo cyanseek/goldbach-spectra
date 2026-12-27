@@ -31,3 +31,6 @@ public import QuarterZeros
 public import Defant
 public import DefantPrime
 public import DefantSquare
+public import RecordCost
+public import PrimeSwitch
+public import PrimeCap
