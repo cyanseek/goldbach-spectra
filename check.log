@@ -1,16 +1,26 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-c4a92c064a7bdcf9663a2760365eb4340dbb745ac1c32acc839f4f50018ddd90  Audit.lean
+52598b7eb10530d6cc7e51b841a0c7bca72bce05b3994295d4d52590ad0c078e  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
+002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
+58794ecb79721739404bd20debf2c6ce7f22414409c74758149dfbc413bbbed4  CountingBound.lean
 e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbach.lean
+fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
-e097b2fcddbebbec01ca7b02ace11fd5076229b3c728da88b6b9ba79069be870  Goldbach.lean
+084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
+a66a311a995ef5947d02b44d28a9e61b7b5b3c7363a65b30db994e419df84c94  Goldbach.lean
+075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
+2ea7572577d598ab23dbf2c77aa55aa7915b239a1ed0fcaf8970525d7cb83333  OddPair.lean
 77392c62bf24520303a06fa92bb7e628464762aff1eb1d0da10b9baef142c632  OneSample.lean
 04b4cbd499c5fc120c779647bd34f00d330ed835764bea7e00dd22793607bb39  PowerFilter.lean
+152765f538e735091a6389b524e5eada9944121514711f7258b98c6cd0814378  PrimeEntropy.lean
 ec4592299b8de46a9c7e613549383f66f5d7a29d790dac442ca8c0b1614a7c95  Profiles.lean
 a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
+cc43b8b9e4323dedc4b7a5d5d1427b06dd59eec4fd8a9d2ead3e8b29d9dc998c  RecordCodes.lean
+e2a812f37ac95217b36d5cbf9b0dce440b3d3845776f0cc9e7a874dc376f0c7b  ShortSieve.lean
 2ffd299cb9759eeb55d6e7fa2ed1887bbbfdca5c7f4801da0e8fad254ec08d8d  SmoothModulus.lean
+0ee6393cfa78343460aa6be675f354a86b75b9cc4efd97bd3782fc53f69d2a70  SparseCount.lean
 efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.lean
 'Capacity.monic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -108,3 +118,85 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'SparseTotient.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SparseTotient.missing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SparseTotient.forced_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountingBound.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountingBound.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPair.signed_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPair.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPair.no_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPair.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPair.lower_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPair.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPair.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPair.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.raw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.half_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.known_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.score_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.uniform_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.covers_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.covers_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.accepted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.correct_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighSamples.zeta_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.order_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.diagonal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.norm_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.noncentral_of_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.factorial_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.strip_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.finite_gevrey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.tail_of_mellin_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.noncentral_of_mellin_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.noncentral_prompt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedWindow.noncentral_prompt_of_mellin_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.far_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.lost_at_most_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.small_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.index_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.changes_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.injective_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.records_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.fiber_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.candidate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCodes.candidates_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.shell_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.shell_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.shell_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.log_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.count_at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.choose_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.count_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeEntropy.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.harmonic_le_two_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.invert_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.gcd_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.multiples_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.primes_le_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.weight_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.weights_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.sieve_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.choose_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.prime_interval_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortSieve.prime_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseCount.records_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseCount.masks_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseCount.log_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseCount.log_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseCount.sparsely_totient' depends on axioms: [propext, Classical.choice, Quot.sound]

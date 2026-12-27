@@ -1,6 +1,6 @@
 # Counting sparsely totient integers by displacement of prime factors
 
-*Research note, 27 December 2026. This version includes a paper proof, a Lean formalization of the finite arithmetic estimates, and independent finite checks. It has not been peer reviewed.*
+*Research note, 27 December 2026. Theorem 1 has a complete Lean proof. The consequences in Section 4 are separate arguments. It has not been peer reviewed.*
 
 ## 1. A bound from a single comparison
 
@@ -8,7 +8,7 @@ Call $n$ **sparsely totient** if $\varphi(m)>\varphi(n)$ for every integer $m>n$
 
 $$
  y=\max\{t\in\mathbb N:tP(t)\le n\},\quad Y=y+1,\quad P=P(y),
- \qquad Q=P(\lfloor n/P\rfloor+1).
+ \qquad Q=P\cdot(\lfloor n/P\rfloor+1).
 $$
 
 Let $A(x)$ count all positive integers $n\le x$ passing the single test $\varphi(n)<\varphi(Q)$. Every sparsely totient integer passes it, since $Q>n$.
@@ -22,6 +22,8 @@ $$
 $$
 
 This saves a factor $\sqrt{\log\log x}$ in the upper bound for $\log F(x)$ compared with [Masser and Shiu, Theorem 4, p. 408](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=3). The estimate applies to the larger set defined by a single comparison. We do not claim a matching lower bound or priority over all subsequent literature.
+
+[Lean theorem and full statement](SparseCount.lean) · [Axiom report](check.log) · [Matching lower bound for the larger set](SharpComparison.md)
 
 The argument arose from [choosing a modulus for prime-pair recovery](SmoothModulus.md). A full family of Dirichlet characters has size $\varphi(q)$. A nearly minimizing family above a prescribed cutoff suggests a stringent test on the discrepancies between the prime divisors of a true minimizer and those of a primorial.
 
@@ -121,7 +123,13 @@ This counts distinct extremal values. It gives no improvement of a prime gap bou
 
 **The $j$th sparsely totient number.** For the increasing enumeration $n_j$, (1) gives $\log n_j\gg(\log j)^2\log\log j$ for large $j$. To see this, square the inequality at $x=n_j$ and use $n_j\ge j$. In particular $\sum_j n_j^{-\sigma}$ converges for every $\sigma>0$. The qualitative convergence and superpolynomial growth asked about in [Das, Eyyunni and Patil, Question 5](https://arxiv.org/pdf/1907.09923#page=19) already follow from the 1986 bound. For a uniform exponent $1+\epsilon$ one can handle the finitely many remaining indices using $n_j>j$.
 
-**A finite threshold for a prescribed divisor.** Given a prime $p$, set $B=(3p-1)P(3p-1)$. If $N_1(k)=\max\{n\,\colon\, \varphi(n)\le k\}$ is missing $p$, Lemma 2 gives $N_1(k)<B$. Since $k<\varphi(N_1(k)+1)\le N_1(k)$, we need only check $k<B$. For all those $k$, $N_1(k)\le2k^2$. Thus a finite search suffices for the threshold in [Question 3 of the same paper](https://arxiv.org/pdf/1907.09923#page=19), using the paper's stated strict inequality in the threshold variable. This is a bound for a search, not an efficient closed formula. For Question 4, [Masser and Shiu, Lemma 5](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=13) already gives $R<p^2$ when $p$ is absent, hence $v_q(n)\le1+\lfloor \log_q(p^2-1)\rfloor$.
+**A finite threshold for a prescribed divisor.** Given a prime $p$, set $B=(3p-1)P(3p-1)$. If $N_1(k)=\max\{n\,\colon\, \varphi(n)\le k\}$ is missing $p$, Lemma 2 gives $N_1(k)<B$. Since $k<\varphi(N_1(k)+1)\le N_1(k)$, we need only check $k<B$. For all those $k$, $N_1(k)\le2k^2$. Thus a finite search suffices for the threshold in [Question 3 of the same paper](https://arxiv.org/pdf/1907.09923#page=19), using the paper's stated strict inequality in the threshold variable. Specifically, write $V=\varphi(\mathbb N_{\ge1})$ and use $k,m\in V$ as in the question. With the printed strict condition $k>m$ the threshold is
+
+$$
+ T(p)=\max\bigl(\{1\}\cup\{k\in V\mid k<B,\ p\nmid N_1(k)\}\bigr).
+$$
+
+A larger cutoff than the last exception is unnecessary for that strict convention. For example, $N_1(1)=2$ and the paper's Corollary 1.5 gives divisibility by 3 for $k\in V$ above 1. This yields $T(3)=1$ under the strict convention. The neighboring example $T(3)=2$ corresponds to the inclusive convention $k\ge m$. The formula here is finite and can be computationally expensive. For Question 4, [Masser and Shiu, Lemma 5](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=13) already gives $R<p^2$ when $p$ is absent, hence $v_q(n)\le1+\lfloor \log_q(p^2-1)\rfloor$.
 
 ## 5. Elementary estimates used in the counting argument
 
@@ -149,9 +157,9 @@ $\binom{2m}{m}\mid\operatorname{lcm}(1,\ldots,2m)$. Its logarithm is at least $2
 
 ## 6. The scope of the calculation
 
-[The finite arithmetic proofs](SparseTotient.lean) use [the primorial comparison](SmoothModulus.lean). The arguments in Sections 3–5 are given here on paper. [The checker](verify_sparse.py) uses independent integer arithmetic. It tests finite consequences and does not extrapolate a growth rate. The count in Theorem 1 depends on elementary prime arithmetic and a short-interval upper sieve. It has no BSD or Riemann-hypothesis assumption.
+[The finite arithmetic proofs](SparseTotient.lean) use [the primorial comparison](SmoothModulus.lean). [RecordCodes.lean](RecordCodes.lean) uses a shorter encoding for Section 3. The code stores the primes at most $2Y$ via their changes from $T$ and encodes the entire remaining multiplier by one integer below $Y^7$. At most five remote primes are removed. Since $d\ge0$, the product of the retained primes is at least $P/Y^5$, giving this bound. [PrimeEntropy.lean](PrimeEntropy.lean) proves (6) from (5). [ShortSieve.lean](ShortSieve.lean) proves (5) with constant 20 by a variant of the argument in Section 5. [CountingBound.lean](CountingBound.lean) supplies the Chebyshev comparison and logarithmic estimates. [SparseCount.lean](SparseCount.lean) combines these proofs. The declaration `SparseCount.log_count` proves the simultaneous bound. `SparseCount.sparsely_totient` spells out the strict future minimum using only Euler's totient and the elementary sets and functions in the statement. Both quantify a single positive constant for all integers $X\ge3$. Section 4 and the [lower bound for the comparison class](SharpComparison.md) are paper proofs. [The checker](verify_sparse.py) uses independent integer arithmetic. It tests finite consequences and does not extrapolate a growth rate. The count in Theorem 1 depends on elementary prime arithmetic and a short-interval upper sieve. It has no BSD or Riemann-hypothesis assumption.
 
-Run `python -B verify_sparse.py` with Python 3.10 or newer. The default calculation uses the first eight primes, whose product is $9\,699\,690$ with totient $1\,658\,880$. For any integer with at least eight prime factors, the latter is a lower bound for its totient, counting distinct primes here. For an integer with fewer such factors the ratio of those two numbers (totient divided by product) is a lower bound for the normalized totient. Thus sieving through $5\,847\,131$ eliminates uncertainty from larger competitors for all $n\le10^6$. The independent computation of the maxima $Q_*(k)$ for $2\le k\le172\,801$ gives exactly the same 150 records.
+Run `python -B verify_sparse.py` with Python 3.10 or newer. The default calculation uses the first eight primes, whose product is $9\,699\,690$ with totient $1\,658\,880$. For any integer with at least eight distinct prime factors, the latter is a lower bound for its totient. For an integer with fewer such factors the ratio of those two numbers (totient divided by product) is a lower bound for the normalized totient. Thus sieving through $5\,847\,131$ eliminates uncertainty from larger competitors for all $n\le10^6$. The independent computation of the maxima $Q_*(k)$ for $2\le k\le172\,801$ gives exactly the same 150 records.
 
 | $x$ | $F(x)$ | $A(x)$ |
 | ---: | ---: | ---: |

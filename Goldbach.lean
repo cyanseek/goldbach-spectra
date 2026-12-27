@@ -11,3 +11,13 @@ public import LocalRank
 public import Boundary
 public import SmoothModulus
 public import SparseTotient
+public import CountingBound
+public import OddPair
+public import HighSamples
+public import FixedWindow
+public import GevreyTail
+public import CheckWindow
+public import RecordCodes
+public import PrimeEntropy
+public import ShortSieve
+public import SparseCount

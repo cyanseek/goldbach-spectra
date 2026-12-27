@@ -6,7 +6,7 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 ## A related counting result
 
-How many times does the cheapest full family change? [Counting sparsely totient integers](SparseTotient.md) proves on paper that even a single necessary comparison leaves at most $\exp(O(\sqrt{\log x/\log\log x}))$ candidates through $x$. This sharpens the bound in Masser and Shiu's Theorem 4 and applies to the distinct values of an extremal density for admissible tuples. [Lean](SparseTotient.lean) verifies the finite displacement estimates. [Exact enumeration](verify_sparse.py) gives 150 records among 278 local candidates through one million.
+How many times does the cheapest full family change? [Counting sparsely totient integers](SparseTotient.md) proves in Lean that even a single necessary comparison leaves at most $\exp(O(\sqrt{\log x/\log\log x}))$ candidates through $x$. This sharpens the bound in Masser and Shiu's Theorem 4 and applies to the distinct values of an extremal density for admissible tuples. [The final Lean theorem](SparseCount.lean) uses only Mathlib and this repository. A [matching lower bound on paper](SharpComparison.md) applies to the larger comparison class. [Exact enumeration](verify_sparse.py) gives 150 records among 278 local candidates through one million.
 
 ## Results and dependencies
 
@@ -14,7 +14,9 @@ How many times does the cheapest full family change? [Counting sparsely totient 
 | --- | --- | --- |
 | Can one set of data recover many sums? | One principal logarithm $\log L(2,\chi)$ per character recovers every ordered pair up to $q/2$ for a power of two $q$. Mean absolute input error $1/(4q^2)$ is allowed. | [Full Lean proof and interval checks](ONE-SAMPLE.md) |
 | Can the whole period be used? | For any $q>X$ recover all sums through $X$ from $\varphi(q)$ samples, the factors of $q$ and a square check. A constructive choice uses $o(X)$ samples, within a factor tending to 1 of the minimum over these moduli. | [Full interval and counterexample](FULL-RESIDUES.md) · [Modulus selection](SmoothModulus.md) |
-| How do missing rows affect a Gram determinant? | In a family of mixed Vandermonde blocks the zero order separates repeated nodes from the loss due to too few rows. | [Exact Lean formula](LocalRank.lean) |
+| What if we increase the evaluation point? | Any modulus works with a sufficiently large integer argument and a precision budget. At modulus 1 a single principal logarithm of $\zeta(2X+1)$ suffices at a cost of order $X\log X$ bits. | [Lean proof and interval checks](HIGH-SAMPLES.md) |
+| What survives on the original Li–Liu window? | Two families of odd characters cancel the common diagonal. For the fixed smooth weight a height of order $(\log\log N)^2$ suffices to transfer a specified critical-line gap, conditional on that lower-height gap. | [Odd moments](Energy.md) · [New cutoffs and assumptions](FixedWindow.md) |
+| How do missing rows affect a Gram determinant? | In a family of mixed Vandermonde blocks the zero order separates repeated nodes from the loss due to too few rows. | [Matrix formula and stability](LocalRank.md) |
 | Can we restrict to odd primitive characters? | At $q=4m$ a quarter of the characters recover a compact von Mangoldt transform on the first quarter of the period. These are exactly the odd primitive characters for a power of two. | [Finite Lean proof](Quarter.md) |
 | How far up the zero lists do we need to go? | For one even $N$ use actual zeros through $24(\lceil\log_2(2N)\rceil+6)$, local corrections and one midpoint bit. A linear map removes all higher prime powers. | [Analytic proof and interval checks](FiniteHeight.md) · [Lean from the raw error bound](PowerFilter.lean) |
 | What does positive interpolation control? | General labelled tests of fixed mass and fixed zero energy can still realize arbitrary coherent sums with conjugation symmetry. | [Paper argument using the new preprint](PositiveBoundary.md) |

@@ -1,0 +1,455 @@
+{
+  "python_flint": "0.9.0",
+  "checks": [
+    {
+      "X": 19,
+      "q": 1,
+      "s": 39,
+      "samples": 1,
+      "tolerance_bits": 169,
+      "working_bits": 249,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 126080,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 19,
+      "q": 2,
+      "s": 20,
+      "samples": 1,
+      "tolerance_bits": 88,
+      "working_bits": 168,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 250036,
+        "coherent": 150024,
+        "one_character": 250036
+      }
+    },
+    {
+      "X": 19,
+      "q": 4,
+      "s": 11,
+      "samples": 2,
+      "tolerance_bits": 50,
+      "working_bits": 130,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 250090,
+        "coherent": 250090,
+        "one_character": 250090
+      }
+    },
+    {
+      "X": 19,
+      "q": 6,
+      "s": 8,
+      "samples": 2,
+      "tolerance_bits": 37,
+      "working_bits": 117,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 251884,
+        "coherent": 207764,
+        "one_character": 251886
+      }
+    },
+    {
+      "X": 19,
+      "q": 8,
+      "s": 6,
+      "samples": 4,
+      "tolerance_bits": 29,
+      "working_bits": 109,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 250427,
+        "coherent": 175240,
+        "one_character": 250429
+      }
+    },
+    {
+      "X": 19,
+      "q": 16,
+      "s": 4,
+      "samples": 8,
+      "tolerance_bits": 20,
+      "working_bits": 100,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 250421,
+        "coherent": 135608,
+        "one_character": 250705
+      }
+    },
+    {
+      "X": 19,
+      "q": 30,
+      "s": 3,
+      "samples": 8,
+      "tolerance_bits": 16,
+      "working_bits": 96,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 258612,
+        "coherent": 179419,
+        "one_character": 264838
+      }
+    },
+    {
+      "X": 19,
+      "q": 32,
+      "s": 3,
+      "samples": 16,
+      "tolerance_bits": 16,
+      "working_bits": 96,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 250111,
+        "coherent": 140003,
+        "one_character": 250601
+      }
+    },
+    {
+      "X": 19,
+      "q": 64,
+      "s": 2,
+      "samples": 32,
+      "tolerance_bits": 12,
+      "working_bits": 92,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 250991,
+        "coherent": 190559,
+        "one_character": 255691
+      }
+    },
+    {
+      "X": 19,
+      "q": 128,
+      "s": 2,
+      "samples": 64,
+      "tolerance_bits": 12,
+      "working_bits": 92,
+      "prime_count": 8,
+      "ordered_pairs": 32,
+      "minimum_margin_millionths": {
+        "rounded": 250247,
+        "coherent": 127792,
+        "one_character": 253667
+      }
+    },
+    {
+      "X": 64,
+      "q": 1,
+      "s": 129,
+      "samples": 1,
+      "tolerance_bits": 777,
+      "working_bits": 857,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 250000,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 64,
+      "q": 2,
+      "s": 65,
+      "samples": 1,
+      "tolerance_bits": 393,
+      "working_bits": 473,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 246812,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 64,
+      "q": 4,
+      "s": 33,
+      "samples": 2,
+      "tolerance_bits": 201,
+      "working_bits": 281,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 250000,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 64,
+      "q": 6,
+      "s": 23,
+      "samples": 2,
+      "tolerance_bits": 141,
+      "working_bits": 221,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 250000,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 64,
+      "q": 8,
+      "s": 17,
+      "samples": 4,
+      "tolerance_bits": 105,
+      "working_bits": 185,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 250000,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 64,
+      "q": 16,
+      "s": 9,
+      "samples": 8,
+      "tolerance_bits": 57,
+      "working_bits": 137,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 250000,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 64,
+      "q": 30,
+      "s": 6,
+      "samples": 8,
+      "tolerance_bits": 39,
+      "working_bits": 119,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250047,
+        "coherent": 171714,
+        "one_character": 250047
+      }
+    },
+    {
+      "X": 64,
+      "q": 32,
+      "s": 5,
+      "samples": 16,
+      "tolerance_bits": 33,
+      "working_bits": 113,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 247716,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 64,
+      "q": 64,
+      "s": 3,
+      "samples": 32,
+      "tolerance_bits": 21,
+      "working_bits": 101,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250019,
+        "coherent": 250019,
+        "one_character": 250078
+      }
+    },
+    {
+      "X": 64,
+      "q": 128,
+      "s": 2,
+      "samples": 64,
+      "tolerance_bits": 15,
+      "working_bits": 95,
+      "prime_count": 18,
+      "ordered_pairs": 207,
+      "minimum_margin_millionths": {
+        "rounded": 250247,
+        "coherent": 250247,
+        "one_character": 250836
+      }
+    },
+    {
+      "X": 127,
+      "q": 1,
+      "s": 255,
+      "samples": 1,
+      "tolerance_bits": 1786,
+      "working_bits": 1866,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 145189,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 2,
+      "s": 128,
+      "samples": 1,
+      "tolerance_bits": 898,
+      "working_bits": 978,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 144445,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 4,
+      "s": 65,
+      "samples": 2,
+      "tolerance_bits": 458,
+      "working_bits": 538,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 250000,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 6,
+      "s": 44,
+      "samples": 2,
+      "tolerance_bits": 311,
+      "working_bits": 391,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 144912,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 8,
+      "s": 33,
+      "samples": 4,
+      "tolerance_bits": 234,
+      "working_bits": 314,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 128915,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 16,
+      "s": 17,
+      "samples": 8,
+      "tolerance_bits": 122,
+      "working_bits": 202,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 126552,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 30,
+      "s": 10,
+      "samples": 8,
+      "tolerance_bits": 73,
+      "working_bits": 153,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 246105,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 32,
+      "s": 9,
+      "samples": 16,
+      "tolerance_bits": 66,
+      "working_bits": 146,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 157252,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 64,
+      "s": 5,
+      "samples": 32,
+      "tolerance_bits": 38,
+      "working_bits": 118,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250000,
+        "coherent": 250000,
+        "one_character": 250000
+      }
+    },
+    {
+      "X": 127,
+      "q": 128,
+      "s": 3,
+      "samples": 64,
+      "tolerance_bits": 24,
+      "working_bits": 104,
+      "prime_count": 31,
+      "ordered_pairs": 602,
+      "minimum_margin_millionths": {
+        "rounded": 250002,
+        "coherent": 164983,
+        "one_character": 250010
+      }
+    }
+  ]
+}
