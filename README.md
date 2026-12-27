@@ -8,6 +8,14 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 [The two constructions and their proofs](Seams.md) extract the ordered representation count from disjoint arithmetic windows in the new OpenAI framework. Independently, for $q=2^s\ge64$, the nontrivial zeros through height $4s+44$ of just $q/8$ odd primitive characters recover **every pair** for all sums up to $q/12$. A common additive term disappears under projection. The [Lean](SeamCount.lean) [proofs](QuarterZeros.lean) handle the finite transfer, with the analytic estimates and cohomology inputs identified separately. [Interval certificates](sector-results.json) · [Reproduce](certify_sector.py)
 
+## How many Fourier powers determine a count?
+
+On odd positions below $N=2^a\ge8$, [one exact algebraic power](DyadicCounts.md) determines the ordered count for binary inputs of known size. Two suffice without that information, and for $N\ge32$ two are necessary even for presence or absence. For normalized measurements of fixed rows bounded by 1, errors $2^{-d_i}$ and population $2\le M\le N/4$, even the decision requires $\log_2\binom{N/4}{\lfloor M/2\rfloor}\le 2\sum_i(d_i+2)$. Prime masks satisfy the exact formulas. The lower bounds are for arbitrary bit sets.
+
+[Free real or complex weights](FreeGuard.md) have different sharp thresholds. At $N=64$ real inputs need 16 powers. Adding the full extra half-window raises this to 34, even with adaptive choices and strict positivity. The last section connects this obstruction to positive interpolation.
+
+[Lean recovery criteria](Recoverability.lean) · [Indispensable queries](PowerWitness.lean) · [Dyadic counts](DyadicPower.lean) · [Precision bound](PairPacking.lean) · [Integer checks](verify_powers.py)
+
 ## Beyond a full period with zeros below height one
 
 For sufficiently large $q=2^s$, take $X=Kq$ with $1\le K\le 10^{-12}\sqrt{\log q}$. The [new reconstruction](BeyondPeriod.md) uses **height $19/20$ at that single conductor**. Odd and even primitive characters separate the signs. Polynomial moments separate repeated residues. A preliminary divisibility filter through $(2X)^{1/8}$ gives $O(X/\log X)$ weighted sums and $O(X)$ aggregated bits in total. A second version omits the filter with a shorter range and a larger bit budget. These bounds are asymptotic.

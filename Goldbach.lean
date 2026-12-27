@@ -71,3 +71,7 @@ public import PrimeExpansion
 public import Radicals
 public import PrimeBoundary
 public import ThreeGaps
+public import Recoverability
+public import PowerWitness
+public import DyadicPower
+public import PairPacking
