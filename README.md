@@ -1,0 +1,48 @@
+# Goldbach spectra
+
+[简体中文](README.zh-CN.md) · [Lean proof audit](check.log) · [Sampling and capacity](Capacity.md)
+
+How much information about binary prime sums survives a smooth cutoff? The finite counting identity here holds separately for each even integer $N\ge4$. A positive lower bound for every $N$ remains open in this work.
+
+## Exact counts with room to smooth
+
+Write $R(N)$ for the number of **ordered** prime pairs with sum $N$. Take real weights with $w(p)=1$ for primes up to $N$. For a Dirichlet character modulo $2N$ put
+
+$$
+S_\chi=\sum_{\substack{2p<3N,\ p\ \mathrm{prime}\\(p,2N)=1}}w(p)\chi(p).
+$$
+
+[DoubledGoldbach.exact_count](DoubledGoldbach.lean) proves
+
+$$
+R(N)=\mathbf 1_{\mathbb P}(N/2)
++\frac{1}{\varphi(2N)}\sum_{\chi\bmod 2N}\Re\chi(N-1)\,|S_\chi|^2.
+$$
+
+* **Why double the modulus?** On odd residues multiplication by $N-1$ sends $p$ to $N-p$ modulo $2N$. Orthogonality selects sums congruent to $N$ modulo $2N$. The next possible sum is $3N$, outside the support. The weight can taper over the extra half-interval without changing the count.
+* **Why add the midpoint?** Distinct prime summands are units. The repeated prime divides $N$. For $N=10$, the signed energy counts $(3,7)$ and $(7,3)$, and the bit restores $(5,5)$.
+* **How accurate must the data be?** If $|w|\le1$ on the sample and the mean squared error of the complex inputs is at most $1/(64N)$, the result differs from $R(N)$ by at most $25/64$. Round to the nearest integer. See `stable_count` and `threshold_iff`.
+
+Direct prime summation is one way to generate the spectral data. The identity alone gives no speedup.
+
+## From sampling to a determinant
+
+[Capacity.norming_capacity](Capacity.lean) turns a polynomial sampling bound on a finite set into a lower bound on its Vandermonde product. Applied to normalized Goldbach summands, a sampling bound through degree $(\log N)^3$ gives the requested capacity bound even through size $(\log N)^3+1$. [The proof](Capacity.md) states the arithmetic hypothesis explicitly.
+
+## Reproduce
+
+Install Lean via [elan](https://github.com/leanprover/elan). The toolchain and Mathlib revision are pinned. From the repository root run
+
+```sh
+lake exe cache get
+lake build
+lake env lean -DwarningAsError=true Audit.lean
+```
+
+The [audit](Audit.lean) lists the key declarations. The [recorded output](check.log) includes SHA-256 hashes of the Lean files. Axioms are checked separately from the hypotheses in each theorem type.
+
+## Context and credit
+
+Jiamin Li and Jianya Liu use character parity to extract a weighted prime correlation in [their projection method](https://mrc.sdu.edu.cn/english/info/1018/1544.htm). The questions about reconstruction and relative volumes were also motivated by [OpenAI's December 25 manuscripts](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md). The finite proofs use Mathlib and require neither BSD nor GRH. The two arithmetic prompts in [Capacity.lean](Capacity.lean) come from the [Goldbach research platform](https://www.goldbach.tech/), with links and statement hashes in the note.
+
+Developed with AI assistance. [Apache-2.0](LICENSE).
