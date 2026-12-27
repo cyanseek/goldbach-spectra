@@ -1,16 +1,17 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-8d6b47eb7637056df7c04046b7a2f7e3f7dc0b443e6a56cf4bb122cfdc451e59  Audit.lean
+c4a92c064a7bdcf9663a2760365eb4340dbb745ac1c32acc839f4f50018ddd90  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbach.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
-2137151aafd57d553c51cb5dd0cb7cdde9ab402e95eeda845da4869f3ba24654  Goldbach.lean
+e097b2fcddbebbec01ca7b02ace11fd5076229b3c728da88b6b9ba79069be870  Goldbach.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
 77392c62bf24520303a06fa92bb7e628464762aff1eb1d0da10b9baef142c632  OneSample.lean
 04b4cbd499c5fc120c779647bd34f00d330ed835764bea7e00dd22793607bb39  PowerFilter.lean
 ec4592299b8de46a9c7e613549383f66f5d7a29d790dac442ca8c0b1614a7c95  Profiles.lean
 a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
 2ffd299cb9759eeb55d6e7fa2ed1887bbbfdca5c7f4801da0e8fad254ec08d8d  SmoothModulus.lean
+efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.lean
 'Capacity.monic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.insert_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -98,3 +99,12 @@ a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
 'SmoothModulus.identified_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SmoothModulus.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SmoothModulus.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.Record.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.local_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.penalty_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.penalty_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.distance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.missing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseTotient.forced_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

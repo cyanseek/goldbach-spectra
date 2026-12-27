@@ -87,3 +87,12 @@ import Goldbach
 #print axioms SmoothModulus.identified_iff
 #print axioms SmoothModulus.recover_all
 #print axioms SmoothModulus.chosen
+#print axioms SparseTotient.Record.localize
+#print axioms SparseTotient.local_ratio
+#print axioms SparseTotient.counts
+#print axioms SparseTotient.penalty_eq
+#print axioms SparseTotient.penalty_lt
+#print axioms SparseTotient.distance_bound
+#print axioms SparseTotient.repeated
+#print axioms SparseTotient.missing_bound
+#print axioms SparseTotient.forced_divisor

@@ -4,6 +4,10 @@
 
 How much information about binary prime sums survives a smooth cutoff? The finite counting identity here holds separately for each even integer $N\ge4$. A positive lower bound for every $N$ remains open in this work.
 
+## A related counting result
+
+How many times does the cheapest full family change? [Counting sparsely totient integers](SparseTotient.md) proves on paper that even a single necessary comparison leaves at most $\exp(O(\sqrt{\log x/\log\log x}))$ candidates through $x$. This sharpens the bound in Masser and Shiu's Theorem 4 and applies to the distinct values of an extremal density for admissible tuples. [Lean](SparseTotient.lean) verifies the finite displacement estimates. [Exact enumeration](verify_sparse.py) gives 150 records among 278 local candidates through one million.
+
 ## Results and dependencies
 
 | Question | Result | Evidence |

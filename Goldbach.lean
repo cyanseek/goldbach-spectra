@@ -10,3 +10,4 @@ public import FullResidues
 public import LocalRank
 public import Boundary
 public import SmoothModulus
+public import SparseTotient
