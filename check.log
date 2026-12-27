@@ -1,14 +1,15 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-52598b7eb10530d6cc7e51b841a0c7bca72bce05b3994295d4d52590ad0c078e  Audit.lean
+709e5da71d701bb20829eb66b7ed3ceaf2170a774b464a9308a7d4d32fbebc5d  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
 58794ecb79721739404bd20debf2c6ce7f22414409c74758149dfbc413bbbed4  CountingBound.lean
 e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbach.lean
+57bc437b2fff1cd8720c5d8e44b003bc556a25f333426445c35f58ad47d337a7  Exchange.lean
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-a66a311a995ef5947d02b44d28a9e61b7b5b3c7363a65b30db994e419df84c94  Goldbach.lean
+43994b6c96c446cd267ebb33c5e38f787fa142d1b6af9e2254d1648c849777bd  Goldbach.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
 2ea7572577d598ab23dbf2c77aa55aa7915b239a1ed0fcaf8970525d7cb83333  OddPair.lean
@@ -17,11 +18,14 @@ a66a311a995ef5947d02b44d28a9e61b7b5b3c7363a65b30db994e419df84c94  Goldbach.lean
 152765f538e735091a6389b524e5eada9944121514711f7258b98c6cd0814378  PrimeEntropy.lean
 ec4592299b8de46a9c7e613549383f66f5d7a29d790dac442ca8c0b1614a7c95  Profiles.lean
 a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
+9ad5954b2baab238bb5f04b95dd68ec54b88ddd00681a632da6b90ae48ded5de  RecordCases.lean
 cc43b8b9e4323dedc4b7a5d5d1427b06dd59eec4fd8a9d2ead3e8b29d9dc998c  RecordCodes.lean
+53a6c42cad44f7e49630c390ee566065a4013fb6b977e1e10a9607d126be78f6  RecordOverlap.lean
 e2a812f37ac95217b36d5cbf9b0dce440b3d3845776f0cc9e7a874dc376f0c7b  ShortSieve.lean
 2ffd299cb9759eeb55d6e7fa2ed1887bbbfdca5c7f4801da0e8fad254ec08d8d  SmoothModulus.lean
 0ee6393cfa78343460aa6be675f354a86b75b9cc4efd97bd3782fc53f69d2a70  SparseCount.lean
 efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.lean
+5e6320969e8f4d80c4043aee65c97665f2db7467d0e8b33a8976884401e921d8  SumProduct.lean
 'Capacity.monic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.insert_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -200,3 +204,37 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'SparseCount.log_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SparseCount.log_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SparseCount.sparsely_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.split_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.phi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.repeat_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.single_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.small_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordExchange.unique_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.compatible_of_sum_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.force_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.primorial_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.primorial_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.primorial_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.small_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.common_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordOverlap.bounded_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCases.even_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCases.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCases.five_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCases.seven_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordCases.three_misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.five_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.thirty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.two_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.last_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.no_sum_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.last_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProduct.question_eight' depends on axioms: [propext, Classical.choice, Quot.sound]

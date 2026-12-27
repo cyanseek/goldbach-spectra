@@ -2,6 +2,10 @@
 
 [English](README.md) · [Lean 声明与公理核验](check.log) · [取样与容量](Capacity.md)
 
+## 稀疏欧拉函数纪录的和积问题
+
+$x+y$ 和 $xy$ 能同时都是稀疏欧拉函数纪录吗？**不能。** 这回答了 [Das、Eyyunni 和 Patil 的第 8 问](https://arxiv.org/pdf/1907.09923#page=20)，适用于原题的整个集合 $N_1$。设 $z=xy$，将它的每个不同素因子各去掉一次。剩下的数必须既小于 2310 又至少是 2310，矛盾。[完整 Lean 证明](SumProduct.lean)还得到更一般的两个纪录间的限制。[推导全文](SumProduct.md) · [有限整数交叉检查](verify_sum_product.py)
+
 ## 从选模数得到的计数结果
 
 每个模数需要的全体特征数等于欧拉函数值。考察所有比后面任何整数的欧拉函数值都小的纪录点，[计数稿](SparseTotient.md)证明只做一次必要比较，$x$ 以内留下的候选就至多有 $\exp(O(\sqrt{\log x/\log\log x}))$ 个。这个上界收紧了 Masser 与 Shiu 1986 年定理 4 的估计，还可限制可容许元组极值密度的不同取值个数。[总上界已完整通过 Lean](SparseCount.lean)。另有[匹配下界的纸面证明](SharpComparison.md)，仅适用于一次比较所得的较大候选集。[独立程序](verify_sparse.py)在一百万以内找到 278 个候选，其中 150 个是纪录点。

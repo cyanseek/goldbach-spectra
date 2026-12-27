@@ -4,6 +4,10 @@
 
 How much information about binary prime sums survives a smooth cutoff? The finite counting identity here holds separately for each even integer $N\ge4$. A positive lower bound for every $N$ remains open in this work.
 
+## A negative answer to a sum-product question
+
+Can $x+y$ and $xy$ both be sparsely totient? **No.** This answers [Das, Eyyunni and Patil, Question 8](https://arxiv.org/pdf/1907.09923#page=20) for their full set $N_1$. The [complete Lean proof](SumProduct.lean) gives a stronger obstruction for any two records. The key quantity $xy/\operatorname{rad}(xy)$ would have to be both below 2310 and at least 2310. [Proof in five sections](SumProduct.md) · [Independent finite checks](verify_sum_product.py)
+
 ## A related counting result
 
 How many times does the cheapest full family change? [Counting sparsely totient integers](SparseTotient.md) proves in Lean that even a single necessary comparison leaves at most $\exp(O(\sqrt{\log x/\log\log x}))$ candidates through $x$. This sharpens the bound in Masser and Shiu's Theorem 4 and applies to the distinct values of an extremal density for admissible tuples. [The final Lean theorem](SparseCount.lean) uses only Mathlib and this repository. A [matching lower bound on paper](SharpComparison.md) applies to the larger comparison class. [Exact enumeration](verify_sparse.py) gives 150 records among 278 local candidates through one million.
