@@ -10,7 +10,7 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 ## Prime squares in Schemmel's inverse problem
 
-**No prime square is a record for any order $r\ge1$.** This proves [Defant's Conjecture 1 (2015)](https://math.colgate.edu/`integers/p18/p18.pdf#page=8). The [proof](DefantSquare.md) constructs a larger semiprime with no greater cost. Both the [prime interval lemma](DefantPrime.lean) and the [universal theorem](DefantSquare.lean) are proved in Lean. Higher powers were already excluded in the original paper. [Cross-check](verify_defant.py)
+**No prime square is a record for any order $r\ge1$.** This proves [Defant's Conjecture 1 (2015)](https://math.colgate.edu/~integers/p18/p18.pdf#page=8). The [proof](DefantSquare.md) constructs a larger semiprime with no greater cost. Both the [prime interval lemma](DefantPrime.lean) and the [universal theorem](DefantSquare.lean) are proved in Lean. Higher powers were already excluded in the original paper. [Cross-check](verify_defant.py)
 
 ## The largest prime of a sparsely totient integer
 
@@ -24,7 +24,7 @@ The [lower bound](RecordLowerPairs.md) gives $\log F(x)\gg(\log\log x/\log\log\l
 
 ## The cube of the largest prime factor
 
-[Defant's Conjecture 2](https://math.colgate.edu/`integers/p18/p18.pdf#page=12) concerns every record $n>1$ with largest prime factor $p$. [The full-range argument](DEFANT-CUBE-RH.md) excludes $p^3\mid n$ using classical RH as an [external input](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). [The independent argument](DEFANT-CUBE.md) covers every $r\le22$ and also every $p\le3\cdot10^9$ without RH. [Lean reduction with explicit inputs](DefantCube.lean) · [Finite test](check_defant_cube.cpp) · [Shorter prime-product intervals](PRIME-PRODUCT-WINDOWS.md)
+[Defant's Conjecture 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12) concerns every record $n>1$ with largest prime factor $p$. [The full-range argument](DEFANT-CUBE-RH.md) excludes $p^3\mid n$ using classical RH as an [external input](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). [The independent argument](DEFANT-CUBE.md) covers every $r\le22$ and also every $p\le3\cdot10^9$ without RH. [Lean reduction with explicit inputs](DefantCube.lean) · [Finite test](check_defant_cube.cpp) · [Shorter prime-product intervals](PRIME-PRODUCT-WINDOWS.md)
 
 ## A negative answer to a sum-product question
 

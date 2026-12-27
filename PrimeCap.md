@@ -52,7 +52,7 @@ The estimate (1) is centered at $Y$. Replacing $Y$ by $\log n$ in an error term 
 
 ## 2. A supply of comparison integers
 
-Set $L=\log Y$, $h=32Y^{21/40}$ and $\varepsilon=C H/Y$, with $C$ sufficiently large depending only on $a,b,t$. Work throughout with $Y$ sufficiently large. By the [quantitative conclusion of Baker, Harman and Pintz, p. 562](https://www.cs.umd.edu/`gasarch/BLOGPAPERS/BakerHarmanPintz.pdf#page=31), each interval $[Y-h,Y)$ and $(Y,Y+h]$ contains $\gg h/L$ primes. Their result supplies this many primes in intervals starting at any sufficiently large real $u$ and of length $u^{21/40}$, up to an absolute constant in the count.
+Set $L=\log Y$, $h=32Y^{21/40}$ and $\varepsilon=C H/Y$, with $C$ sufficiently large depending only on $a,b,t$. Work throughout with $Y$ sufficiently large. By the [quantitative conclusion of Baker, Harman and Pintz, p. 562](https://www.cs.umd.edu/~gasarch/BLOGPAPERS/BakerHarmanPintz.pdf#page=31), each interval $[Y-h,Y)$ and $(Y,Y+h]$ contains $\gg h/L$ primes. Their result supplies this many primes in intervals starting at any sufficiently large real $u$ and of length $u^{21/40}$, up to an absolute constant in the count.
 
 Apply the two-sided [finite-difference construction](CubeSwitch.md), with width $h$ and span parameter 1. For $t=1$ the construction uses one-prime and equal-sum two-prime exchanges. It gives integers $V$ obtained from $P$ by replacing $m=O(L^{2^{t+1}})$ distinct primes just below $Y$ by $m$ distinct primes just above it, all within distance $h$. There is a fixed real baseline $s_0>0$ such that, writing $S=\log(V/P)$, we have
 

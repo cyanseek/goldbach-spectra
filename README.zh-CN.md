@@ -8,7 +8,7 @@
 
 ## Schemmel 函数的素数平方问题
 
-**对任意正整数 $r$ 和素数 $p$，$p^2$ 都不是第 $r$ 阶稀疏 Schemmel 纪录。** 这证明了 [Defant 2015 年的猜想 1](https://math.colgate.edu/`integers/p18/p18.pdf#page=8)。[证明](DefantSquare.md)构造一个更大的半素数，其函数值不升。[素数区间引理](DefantPrime.lean)和[全称命题](DefantSquare.lean)均在 Lean 内完成。原文已排除三次及以上幂。[有限独立检查](verify_defant.py)
+**对任意正整数 $r$ 和素数 $p$，$p^2$ 都不是第 $r$ 阶稀疏 Schemmel 纪录。** 这证明了 [Defant 2015 年的猜想 1](https://math.colgate.edu/~integers/p18/p18.pdf#page=8)。[证明](DefantSquare.md)构造一个更大的半素数，其函数值不升。[素数区间引理](DefantPrime.lean)和[全称命题](DefantSquare.lean)均在 Lean 内完成。原文已排除三次及以上幂。[有限独立检查](verify_defant.py)
 
 ## 稀疏欧拉函数纪录的最大素因子
 
@@ -22,7 +22,7 @@
 
 ## 最大素因子的立方
 
-[Defant 猜想 2](https://math.colgate.edu/`integers/p18/p18.pdf#page=12)涉及每一个大于 1 的纪录 $n$ 及其最大素因子 $p$。[全范围论证](DEFANT-CUBE-RH.md)使用[经典黎曼猜想这一外部输入](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)，推出 $p^3\nmid n$。[独立论证](DEFANT-CUBE.md)在不用 RH 的情况下覆盖所有 $r\le22$，也覆盖 $p\le3\cdot10^9$ 的全部阶数。[列明两个输入的 Lean 归约](DefantCube.lean) · [整数检查](check_defant_cube.cpp) · [三素数积的更短区间](PRIME-PRODUCT-WINDOWS.md)
+[Defant 猜想 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12)涉及每一个大于 1 的纪录 $n$ 及其最大素因子 $p$。[全范围论证](DEFANT-CUBE-RH.md)使用[经典黎曼猜想这一外部输入](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)，推出 $p^3\nmid n$。[独立论证](DEFANT-CUBE.md)在不用 RH 的情况下覆盖所有 $r\le22$，也覆盖 $p\le3\cdot10^9$ 的全部阶数。[列明两个输入的 Lean 归约](DefantCube.lean) · [整数检查](check_defant_cube.cpp) · [三素数积的更短区间](PRIME-PRODUCT-WINDOWS.md)
 
 ## 稀疏欧拉函数纪录的和积问题
 
