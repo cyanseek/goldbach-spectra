@@ -1,0 +1,5 @@
+fourth-moment coefficient 293/6 rho 3969/10000 cost ratio 3969/6031
+128 exact squarefree masses, six truncations and fourth moment OK
+q=4096 K=3 cutoff=3 starts=512 occupied_rows=512 orbits=224 energy=512
+q=32768 K=8 cutoff=5 starts=6554 occupied_rows=6008 orbits=2015 energy=7646
+q=65536 K=12 cutoff=5 starts=19661 occupied_rows=16384 orbits=4097 energy=26215

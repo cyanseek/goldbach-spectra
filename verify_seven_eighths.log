@@ -1,0 +1,8 @@
+python-flint 0.9.0 precision 128
+alpha [1.00001166671390901e-5 +/- 3.58e-23] variance coefficient [1.87110802228445 +/- 4.03e-15]
+horizontal subintervals 233 max depth 11 certified loss at least [1.0020029280837 +/- 4.44e-14]
+vertical subintervals 366 max depth 12 certified loss at least [1.0020043971412 +/- 3.25e-14]
+spectral and variance margins OK
+python-flint 0.9.0 precision 224
+alpha [1.00001166671390901e-5 +/- 3.58e-23] variance coefficient [1.87110802228445 +/- 4.03e-15]
+direct complex boxes, horizontal 327 vertical 487

@@ -1,0 +1,11 @@
+ball and rational margins OK, c0 = [0.668482816242274 +/- 1.39e-17]
+coefficient exponent margin = [1.32981564226725e-5 +/- 1.94e-20]
+two-class sieve OK, 27 cutoff/shift pairs
+prescribed mask q=1024 K=1 D0=2 candidates=1023 pairs=1533 orbits=65 sum_m=2080 sum_mk=8064 orders=[32]
+prescribed mask q=4096 K=3 D0=3 candidates=8191 pairs=28665 orbits=257 sum_m=16448 sum_mk=65024 orders=[64]
+prescribed mask q=8192 K=9 D0=4 candidates=49151 pairs=565225 orbits=513 sum_m=65664 sum_mk=261120 orders=[128]
+prescribed mask q=262144 K=1 D0=5 candidates=139809 pairs=91749 orbits=16385 sum_m=524320 sum_mk=2064384 orders=[32]
+auxiliary mask q=16384 K=1 D0=23 candidates=5364 pairs=2047 orbits=1025 sum_m=29235 sum_mk=114826 orders=[1, 32]
+synthetic shifted rows K=1 self_inverse=True m=32 sequential digits=4 OK
+synthetic shifted rows K=2 self_inverse=False m=64 sequential digits=16 OK
+synthetic shifted rows K=5 self_inverse=True m=128 sequential digits=20 OK

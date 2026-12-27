@@ -16,6 +16,12 @@ On odd positions below $N=2^a\ge8$, [one exact algebraic power](DyadicCounts.md)
 
 [Lean recovery criteria](Recoverability.lean) · [Indispensable queries](PowerWitness.lean) · [Dyadic counts](DyadicPower.lean) · [Precision bound](PairPacking.lean) · [Integer checks](verify_powers.py)
 
+## One conductor, logarithmically many periods
+
+For sufficiently large $q=2^s$ and $1\le K\le 10^{-14}\log q$, [height $7/8$](HeightSevenEighths.md) at conductor $q$ suffices to recover every prime through $X=Kq$ and hence all ordered pairs of sum at most $X$. No zero location hypothesis is used. The [successive rounding algorithm](LogPeriod.md) costs $O(X/\log X)$ weighted sums, $O(X)$ aggregate bits and $O(X)$ zero evaluations including repetitions. It uses elementary divisibility checks through $(2X)^{1/8}$. The same height works with no preliminary sieve at higher cost. The theorem is asymptotic. The interval certificates cover the constants and the tests use synthetic moment errors.
+
+[Lean localization and rounding](DyadicKernel.lean) · [Height certificate](verify_seven_eighths.log) · [Checks](verify_log_period.py) · [Which argument stops at a logarithm?](GapBoundary.md) · [A height obstruction for positive translations](TranslationLimit.md) · [Fourier error quantiles](FourierQuantiles.md) · [Effects of the sieve](SievedGains.md)
+
 ## Beyond a full period with zeros below height one
 
 For sufficiently large $q=2^s$, take $X=Kq$ with $1\le K\le 10^{-12}\sqrt{\log q}$. The [new reconstruction](BeyondPeriod.md) uses **height $19/20$ at that single conductor**. Odd and even primitive characters separate the signs. Polynomial moments separate repeated residues. A preliminary divisibility filter through $(2X)^{1/8}$ gives $O(X/\log X)$ weighted sums and $O(X)$ aggregated bits in total. A second version omits the filter with a shorter range and a larger bit budget. These bounds are asymptotic.

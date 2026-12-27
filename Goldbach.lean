@@ -75,3 +75,4 @@ public import Recoverability
 public import PowerWitness
 public import DyadicPower
 public import PairPacking
+public import DyadicKernel

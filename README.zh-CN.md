@@ -14,6 +14,12 @@
 
 [可恢复性判据](Recoverability.lean) · [必要性构造](PowerWitness.lean) · [二次幂目标](DyadicPower.lean) · [位数下界](PairPacking.lean) · [整数核验](verify_powers.py)
 
+## 同一导子，零点高度降至八分之七
+
+对充分大的 $q=2^s$ 和 $1\le K\le10^{-14}\log q$，仅用导子为 $q$ 的本原特征、[高度不超过 $7/8$ 的零点](HeightSevenEighths.md)，可以恢复 $X=Kq$ 以内的全部素数以及和不超过 $X$ 的全部有序素数对。这个结论不要求 GRH。[逐次舍入算法](LogPeriod.md)先试除到 $(2X)^{1/8}$，需要 $O(X/\log X)$ 个加权和、总共 $O(X)$ 个聚合数据位，重复使用也计入 $O(X)$ 次零点评值。省去预筛的方案所需数据更多。这是渐近结论，区间证书验证常数，小规模矩检验使用合成误差。
+
+[Lean 局部取值和舍入](DyadicKernel.lean) · [高度证书](verify_seven_eighths.log) · [检查程序](verify_log_period.py) · [哪一类论证在对数阶遇到限制](GapBoundary.md) · [正平移的高度下界](TranslationLimit.md) · [误差分位数](FourierQuantiles.md) · [预筛后的误差](SievedGains.md)
+
 ## 高度小于 1，恢复范围跨越多个周期
 
 对充分大的 $q=2^s$，取 $X=Kq$，其中 $1\le K\le 10^{-12}\sqrt{\log q}$。[跨周期恢复](BeyondPeriod.md)只用**同一导子下高度不超过 $19/20$ 的零点**。奇、偶两类本原特征分开正负号，多个矩分开同一剩余类中的整数。预先试除到 $(2X)^{1/8}$ 时，合计只需 $O(X/\log X)$ 个加权和，聚合数据总量为 $O(X)$ 位。另一个版本不需要试除，适用范围较短，位数要求较高。这些是渐近结论。
