@@ -70,6 +70,12 @@ For primes $5\le p<v$, the primorial through $v$ with $p$ removed is a record if
 
 A [separating polynomial](Holes.md) gives a record after prescribed omissions from a primorial. A [second exact test](EqualCountRecord.lean) covers a whole interval with the same number of prime factors, with [matching local counting estimates](RecordLocalScale.md) on paper. For Schemmel records, the [sharp exponent criterion](DEFANT-SHARP.md) gives a record whose largest prime $p>r$ occurs twice exactly when the next prime is greater than $p+r$. [Complete Lean proof](DefantSharp.lean)
 
+## A sharp boundary and a three-prime counterexample
+
+For a prime $v$ let $l$ be the previous prime and omit $5\le p\le l$ from the primorial through $v$. Suppose $v-p<p-1$. The [sharper test](FixedPrimeWindows.md) gives a totient record if $(v-p)(l-p)<2(p-1)$. At equality it fails **exactly when $l+(v-p)+2$ is prime**. [Complete Lean proof](PrimeBoundary.lean) · [Finite tests at 3,113,843 starts](verify_gap_endpoints.py)
+
+The [square condition for one or two deletions](GapRigidity.md) has a [formal counterexample with three deletions](ThreeGaps.lean) at $v=826957$. The same paper derives exceptional counts for two questions on consecutive primes. The exceptional set has size $O_\epsilon(X^{0.07+\epsilon})$ using a published prime-interval estimate and its computation. Both all-start assertions remain open.
+
 ## A negative answer to a sum-product question
 
 Can $x+y$ and $xy$ both be sparsely totient? **No.** This answers [Das, Eyyunni and Patil, Question 8](https://arxiv.org/pdf/1907.09923#page=20) for their full set $N_1$. The [complete Lean proof](SumProduct.lean) gives a stronger obstruction for any two records. The key quantity $xy/\operatorname{rad}(xy)$ would have to be both below 2310 and at least 2310. [Proof in five sections](SumProduct.md) · [Independent finite checks](verify_sum_product.py)

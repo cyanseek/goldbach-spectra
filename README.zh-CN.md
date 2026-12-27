@@ -68,6 +68,12 @@
 
 [分离多项式](Holes.md)给出从素数连乘积删去若干指定素数后仍为纪录的条件。[另一个完整判据](EqualCountRecord.lean)覆盖同一素因子数的一整段整数，并有[局部计数的匹配上下界](RecordLocalScale.md)。对 Schemmel 纪录，给定 $p>r$，最大素因子为 $p$ 且其指数恰好为二的纪录存在，当且仅当下一素数大于 $p+r$。[证明](DEFANT-SHARP.md) · [完整 Lean](DefantSharp.lean)
 
+## 单缺口的等号判据和三缺口反例
+
+令 $l$ 为素数 $v$ 的前一个素数，从截至 $v$ 的素数连乘积删去素数 $5\le p\le l$，并假设 $v-p<p-1$。若 $(v-p)(l-p)<2(p-1)$，所得整数是欧拉函数纪录。若取等，**恰在 $l+(v-p)+2$ 是素数时失败**。[严格判据与分类](FixedPrimeWindows.md) · [完整 Lean 证明](PrimeBoundary.lean) · [3,113,843 个起点的核验](verify_gap_endpoints.py)
+
+[一或两个缺口的平方判据](GapRigidity.md)在三个缺口时有[完整 Lean 反例](ThreeGaps.lean)，顶点是 $826957$。另用已发表的素数区间估计和其中的计算，将两个连续素数问题的例外数估至 $O_\epsilon(X^{0.07+\epsilon})$。逐点极限和所有起点的断言仍未解决。
+
 ## 稀疏欧拉函数纪录的和积问题
 
 $x+y$ 和 $xy$ 能同时都是稀疏欧拉函数纪录吗？**不能。** 这回答了 [Das、Eyyunni 和 Patil 的第 8 问](https://arxiv.org/pdf/1907.09923#page=20)，适用于原题的整个集合 $N_1$。设 $z=xy$，将它的每个不同素因子各去掉一次。剩下的数必须既小于 2310 又至少是 2310，矛盾。[完整 Lean 证明](SumProduct.lean)还得到更一般的两个纪录间的限制。[推导全文](SumProduct.md) · [有限整数交叉检查](verify_sum_product.py)

@@ -1,6 +1,6 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 eae33e038282987c98710a27ff7b862401be4e752b06fc79ef6884b7b22bd425  AliasMoments.lean
-c26f26c22d07223ffe000a0b5ba38674da76fb7f877c6a2775fd107cd15df1f6  Audit.lean
+f0214b7d46fb167b6a8f132482c0e7e9115a9e441e0fdabfd2042d82e1732a44  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
@@ -19,7 +19,7 @@ c281f8a6893ac5fc1b663ce6be701c504a1acc7d27f6b6ecb1ed8935319c924c  EqualCountReco
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-a6c9754e30c3cb86f98821a04dc740177675e2686fb26dee55e6dae06deb1e18  Goldbach.lean
+fb81dac23ceaaa88faccacfd90b2314c40ea0c30656e1c76f1af69f58f03234c  Goldbach.lean
 760a48fe15222ba5c0b6c1cdc01a9be35ee4254a77a009e28f51dd047543e370  Harmonic.lean
 a34779830578f58746dd71e29c2fe27a9bb18ae96de7f7b90118599c5306f606  HeightThree.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
@@ -33,6 +33,7 @@ cc0ca533901fde51b8d5d5577731df1d83bbeb6744f666de182c8952661a2f18  NearRecord.lea
 ee23870d0224a52168fd60815731220c402483869c613188ff5e41714896ddb7  PairEnergy.lean
 04b4cbd499c5fc120c779647bd34f00d330ed835764bea7e00dd22793607bb39  PowerFilter.lean
 10c4f70e889e19498e9ef2ddaf10d054799053f61cbf89557370bbd7ddcacc78  Predecessor.lean
+90ada97f0efe50c38436c3006c3854eb208a01d04e82705a3a77e0589c5f0901  PrimeBoundary.lean
 1f7dc1bb2c40c13a67eee9d0cfa5989102ca8cfc54fef78cb4d5026b41e95350  PrimeCap.lean
 152765f538e735091a6389b524e5eada9944121514711f7258b98c6cd0814378  PrimeEntropy.lean
 5c2ed1052373e07ddf69636ee5594e854bb0031cd6553ff30b37654e1f362ede  PrimeExpansion.lean
@@ -69,6 +70,7 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 8a16554512fe36c2c1e0e0b792370176a5d7eeb088aa0a8a86c3394bd458259b  SquareWindow.lean
 5e6320969e8f4d80c4043aee65c97665f2db7467d0e8b33a8976884401e921d8  SumProduct.lean
 5a8a5d28d217da85d2aa2733845a99b8fa5ab62f66833003a6d797121321ee7f  ThirdWindow.lean
+c0a0f1715f23094a162bf5f8bd8fe8501c02c637fdb22b7ee799dede04f58c1c  ThreeGaps.lean
 0a5151732021991b7f59b0f82b1d2841f527afb550023235bc96d28e6b2143af  VCExchange.lean
 'Capacity.monic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -660,3 +662,19 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'RadicalSplits.common' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RadicalSplits.reduced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RadicalSplits.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.shifted_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.one_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.forced_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.omission_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.equal_competitor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.equality_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBoundary.equality_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeGaps.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeGaps.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeGaps.six_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeGaps.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeGaps.top_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeGaps.square_test_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -69,3 +69,5 @@ public import PacketModel
 public import Predecessor
 public import PrimeExpansion
 public import Radicals
+public import PrimeBoundary
+public import ThreeGaps
