@@ -6,6 +6,10 @@
 
 [两种构造与证明](Seams.md)给出用 OpenAI 新框架的不相交取值窗口计算有序素数对个数的方法。另有一条独立的经典解析证明。对 $q=2^s\ge64$，只用 $q/8$ 个奇本原特征、高度不超过 $4s+44$ 的非平凡零点，可同时恢复所有和不超过 $q/12$ 的**每一对素数**。各特征共有的加法项经投影抵消。[两份](SeamCount.lean) [Lean 证明](QuarterZeros.lean)覆盖有限转换，解析估计和上同调输入另列。[区间核验数据](sector-results.json) · [复现脚本](certify_sector.py)
 
+## 移动区间和局部限制
+
+[两份平移频谱的乘积](ShiftedGoldbach.md)允许每个偶数单独选择计数区间。采用 [OpenAI 定理 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf)的狄利克雷情形，13 个公开问题的相应结论在共同的 $O(\sqrt X\log^C X)$ 例外集外成立。同一对素数的四个邻数可筛到 $N$ 的固定正次幂，例外为 $O_\epsilon(X^{1/2+\epsilon})$。文中另给例外集较大的第二条路线。[圆周估计 Lean](Shifted.lean) · [局部恒等式](Matched.lean) · [算术核验](verify_shifted.py)
+
 ## 在同一对素数上同时筛选
 
 对几乎所有偶数，同一批中段素数对可以同时满足两个前驱数的奇平方因子限制、四个邻数的筛选，以及两素数乘积减一的平方因子限制。[联合估计](Contact.md)与[三种能量展开式](PairEnergy.md)允许共同的例外集，在 $[X,2X]$ 内至多 $O_A(X/\log^A X)$，其中 $A$ 是任意固定正数。满足文中整除条件时，模 2、3、4 的精确计数律及[抛物线恒等式](PairEnergy.lean)在例外集内也成立。[算术证明](Contact.lean) · [有限筛](ContactSieve.lean) · [重跑检查](verify_contact.py)

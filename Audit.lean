@@ -466,3 +466,13 @@ import Goldbach
 #print axioms RepeatBudget.normalized_lower
 #print axioms RepeatBudget.head_limit
 #print axioms RepeatBudget.row_limit_with_count
+#print axioms Shifted.product_error
+#print axioms Shifted.bessel
+#print axioms Shifted.translated
+#print axioms Shifted.weighted
+#print axioms Shifted.weighted_energy
+#print axioms Shifted.exceptional
+#print axioms Matched.invert
+#print axioms Matched.translated
+#print axioms Matched.mask_dft
+#print axioms Matched.local_identity

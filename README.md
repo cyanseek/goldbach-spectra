@@ -8,6 +8,10 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 [The two constructions and their proofs](Seams.md) extract the ordered representation count from disjoint arithmetic windows in the new OpenAI framework. Independently, for $q=2^s\ge64$, the nontrivial zeros through height $4s+44$ of just $q/8$ odd primitive characters recover **every pair** for all sums up to $q/12$. A common additive term disappears under projection. The [Lean](SeamCount.lean) [proofs](QuarterZeros.lean) handle the finite transfer, with the analytic estimates and cohomology inputs identified separately. [Interval certificates](sector-results.json) · [Reproduce](certify_sector.py)
 
+## Moving intervals and local restrictions
+
+The [two translated spectra](ShiftedGoldbach.md) give a uniform second moment for a rational phase and intervals chosen separately for each target. With the Dirichlet case of [OpenAI, Theorem 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf), thirteen public comparisons hold outside $O(\sqrt X\log^C X)$ targets, and four neighbours of a single pair can be sifted up to a power of $N$ outside $O_\epsilon(X^{1/2+\epsilon})$ targets. A second route to the comparisons uses a larger exceptional set. [Circle estimate in Lean](Shifted.lean) · [Exact local identity](Matched.lean) · [Arithmetic checks](verify_shifted.py)
+
 ## Several tests on the same Goldbach pair
 
 For almost every even target one can impose squarefree conditions on both predecessors, sieve four neighbours and avoid square divisors of the product minus one, **all on the same central pairs**. [The joint estimate](Contact.md) and [three pair-energy expansions](PairEnergy.md) allow a common exceptional set of size $O_A(X/\log^A X)$ in $[X,2X]$ for any fixed $A$. The exact laws at moduli 2, 3 and 4 under the stated divisibility conditions, and the [parabolic identity](PairEnergy.lean), hold even on the exceptional set. [Arithmetic](Contact.lean) · [Finite sieve](ContactSieve.lean) · [Checks](verify_contact.py)
