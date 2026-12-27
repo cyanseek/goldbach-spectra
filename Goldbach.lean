@@ -48,3 +48,7 @@ public import DefantCube
 public import Contact
 public import ContactSieve
 public import PairEnergy
+public import DefantSharp
+public import RecordWindow
+public import EqualCountRecord
+public import Holes

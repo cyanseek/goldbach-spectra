@@ -1,5 +1,5 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-3810d84d347880861fdf32926e968b69a60cc3e6045111932a2e26d20c2543fd  Audit.lean
+814e2385e9d103a5aa4d6f94a8fa3f62dba960737ee372a01038b1d46a2ced99  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
@@ -9,14 +9,17 @@ Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246c
 3061bcfb309cc3009849cfbb7cab60d91ac67a45fc33fba57e0b4c77142652c4  DefantCube.lean
 25b79bcfe30cfcea6c151d896adb15bf43f2db63c82a089956e22b62d37ba97e  Defant.lean
 a96d9f8c0c3a4f1dc99f256c0497b98bcccc7213f070f65eb1ee413a7a554522  DefantPrime.lean
+0fb014d050d04502d750a2e20dd882374ce3b2f8f423c9a6f96290b4d4a348e8  DefantSharp.lean
 3921ca3ea4716ca436467d966bd1306b84d74c9f5e5b2a3c9a7e08b8ce8a43bc  DefantSquare.lean
 e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbach.lean
+c281f8a6893ac5fc1b663ce6be701c504a1acc7d27f6b6ecb1ed8935319c924c  EqualCountRecord.lean
 57bc437b2fff1cd8720c5d8e44b003bc556a25f333426445c35f58ad47d337a7  Exchange.lean
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-c446c0681ee47a1656a3edc60b054a51c6c06c480cf90e3b9fbb1c576b9c2c79  Goldbach.lean
+38ac70e64f134b30d3588671f90b2cac93d05839283f809c9c7fb0be6f886054  Goldbach.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
+8f976df834a0562ac95465aa522b441e667b2a9a584b25f3ff901af1ed557839  Holes.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
 cc0ca533901fde51b8d5d5577731df1d83bbeb6744f666de182c8952661a2f18  NearRecord.lean
 2ea7572577d598ab23dbf2c77aa55aa7915b239a1ed0fcaf8970525d7cb83333  OddPair.lean
@@ -40,6 +43,7 @@ fd3a2a6e3fc3584e0a70799835e821e5930c57147e5c86672195a24246a949cd  RecordMoments.
 b702d910a589929a4ecc4ca99a8a3d07a5e3c4500503d9e64acecaf1554b7e51  RecordPairs.lean
 b98366151a9ad4408d6ff5866f748fca6c926a9252d0fb91be6a93e29d3f1ce1  RecordPreserve.lean
 34a0094ff192ead735eb07e2eda0befacf9eb8ebb8d0273ef76e1855adff29e9  RecordResidues.lean
+87f2dd13fd72553aea102f2ba1ffd4aae747523dab78202a6cae9e473abd4178  RecordWindow.lean
 bd22c30635d1daa4c83b3bd1120e78c803ebf344a1b55df29bad3245859d76c1  SeamCount.lean
 e2a812f37ac95217b36d5cbf9b0dce440b3d3845776f0cc9e7a874dc376f0c7b  ShortSieve.lean
 2ffd299cb9759eeb55d6e7fa2ed1887bbbfdca5c7f4801da0e8fad254ec08d8d  SmoothModulus.lean
@@ -449,3 +453,31 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'PairEnergy.correction_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PairEnergy.correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PairEnergy.parabolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.product_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.base_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.repeated_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.repeated_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.base_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.exponent_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.exponent_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.square_largest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.gaps_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.unbounded_exponent_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.base_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.log_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.changes_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.few_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.small_cost_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordWindow.equal_count_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.many_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.exchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.one_hole' depends on axioms: [propext, Classical.choice, Quot.sound]

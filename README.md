@@ -30,6 +30,10 @@ The [lower bound](RecordLowerPairs.md) gives $\log F(x)\gg(\log\log x/\log\log\l
 
 [Defant's Conjecture 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12) concerns every record $n>1$ with largest prime factor $p$. [The full-range argument](DEFANT-CUBE-RH.md) excludes $p^3\mid n$ using classical RH as an [external input](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). [The independent argument](DEFANT-CUBE.md) covers every $r\le22$ and also every $p\le3\cdot10^9$ without RH. [Lean reduction with explicit inputs](DefantCube.lean) · [Finite test](check_defant_cube.cpp) · [Shorter prime-product intervals](PRIME-PRODUCT-WINDOWS.md)
 
+## Which products are records?
+
+A [separating polynomial](Holes.md) gives a record after prescribed omissions from a primorial. A [second exact test](EqualCountRecord.lean) covers a whole interval with the same number of prime factors, with [matching local counting estimates](RecordLocalScale.md) on paper. For Schemmel records, the [sharp exponent criterion](DEFANT-SHARP.md) gives a record whose largest prime $p>r$ occurs twice exactly when the next prime is greater than $p+r$. [Complete Lean proof](DefantSharp.lean)
+
 ## A negative answer to a sum-product question
 
 Can $x+y$ and $xy$ both be sparsely totient? **No.** This answers [Das, Eyyunni and Patil, Question 8](https://arxiv.org/pdf/1907.09923#page=20) for their full set $N_1$. The [complete Lean proof](SumProduct.lean) gives a stronger obstruction for any two records. The key quantity $xy/\operatorname{rad}(xy)$ would have to be both below 2310 and at least 2310. [Proof in five sections](SumProduct.md) · [Independent finite checks](verify_sum_product.py)

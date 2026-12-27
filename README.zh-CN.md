@@ -28,6 +28,10 @@
 
 [Defant 猜想 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12)涉及每一个大于 1 的纪录 $n$ 及其最大素因子 $p$。[全范围论证](DEFANT-CUBE-RH.md)使用[经典黎曼猜想这一外部输入](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)，推出 $p^3\nmid n$。[独立论证](DEFANT-CUBE.md)在不用 RH 的情况下覆盖所有 $r\le22$，也覆盖 $p\le3\cdot10^9$ 的全部阶数。[列明两个输入的 Lean 归约](DefantCube.lean) · [整数检查](check_defant_cube.cpp) · [三素数积的更短区间](PRIME-PRODUCT-WINDOWS.md)
 
+## 哪些乘积一定是纪录
+
+[分离多项式](Holes.md)给出从素数连乘积删去若干指定素数后仍为纪录的条件。[另一个完整判据](EqualCountRecord.lean)覆盖同一素因子数的一整段整数，并有[局部计数的匹配上下界](RecordLocalScale.md)。对 Schemmel 纪录，给定 $p>r$，最大素因子为 $p$ 且其指数恰好为二的纪录存在，当且仅当下一素数大于 $p+r$。[证明](DEFANT-SHARP.md) · [完整 Lean](DefantSharp.lean)
+
 ## 稀疏欧拉函数纪录的和积问题
 
 $x+y$ 和 $xy$ 能同时都是稀疏欧拉函数纪录吗？**不能。** 这回答了 [Das、Eyyunni 和 Patil 的第 8 问](https://arxiv.org/pdf/1907.09923#page=20)，适用于原题的整个集合 $N_1$。设 $z=xy$，将它的每个不同素因子各去掉一次。剩下的数必须既小于 2310 又至少是 2310，矛盾。[完整 Lean 证明](SumProduct.lean)还得到更一般的两个纪录间的限制。[推导全文](SumProduct.md) · [有限整数交叉检查](verify_sum_product.py)
