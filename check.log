@@ -1,12 +1,16 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-77f94d833f8cfff427a7f716635c363294912585084cd38d488254dd3664a8a0  Audit.lean
+8d6b47eb7637056df7c04046b7a2f7e3f7dc0b443e6a56cf4bb122cfdc451e59  Audit.lean
+483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbach.lean
-106916b9de4ffb05318dbbeeb88c3953a2c89ceaaba7bd902de14b037ba54875  Goldbach.lean
+bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
+2137151aafd57d553c51cb5dd0cb7cdde9ab402e95eeda845da4869f3ba24654  Goldbach.lean
+4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
 77392c62bf24520303a06fa92bb7e628464762aff1eb1d0da10b9baef142c632  OneSample.lean
 04b4cbd499c5fc120c779647bd34f00d330ed835764bea7e00dd22793607bb39  PowerFilter.lean
 ec4592299b8de46a9c7e613549383f66f5d7a29d790dac442ca8c0b1614a7c95  Profiles.lean
 a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
+2ffd299cb9759eeb55d6e7fa2ed1887bbbfdca5c7f4801da0e8fad254ec08d8d  SmoothModulus.lean
 'Capacity.monic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.insert_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -52,3 +56,45 @@ a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
 'DoubledGoldbach.one_family' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DoubledGoldbach.tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DoubledGoldbach.count_of_raw_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.nonsquare_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.tail_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.uniform_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.prime_iff_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.prime_iff_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.recover_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.waves_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.block_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.block_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.hermitian_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.gram_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.volume_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.block_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.protected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.order_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.total_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.total_protected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.mixed_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.ker_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.ker_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.mixed_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRank.detector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleBoundary.old_threshold_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullResidues.small_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.compare_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.harmonic_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.samples_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.sparse_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.dense_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.samples_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.near_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.log_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.threshold_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.identified_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothModulus.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]

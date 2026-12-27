@@ -8,7 +8,7 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 
 [[lean_lib]]
 name = "Goldbach"
-roots = ["Goldbach", "Capacity", "DoubledGoldbach", "Quarter", "Profiles", "OneSample", "PowerFilter"]
+roots = ["Goldbach", "Capacity", "DoubledGoldbach", "Quarter", "Profiles", "OneSample", "PowerFilter", "FullResidues", "LocalRank", "Boundary", "SmoothModulus"]
 
 [lean_lib.leanOptions]
 autoImplicit = false
