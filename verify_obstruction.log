@@ -1,0 +1,4 @@
+python-flint 0.9.0 precision 160
+N 1024 k 338 M 360 L 3 U [0, 1] shift 0 lower 3.194671489515929 witness 4.3275366380951645 frequencies verified by Arb FFT 360
+N 4096 k 1695 M 1920 L 4 U [0, 1, 4095] shift 64 lower 2.2666666666666666 witness 4.032940121174365 frequencies verified by Arb FFT 1920
+N 65536 k 5909 M 8192 L 2 U [0, 1] shift 0 lower 9.899494936611665 witness 11.242490407091617 frequencies verified by Arb FFT 8192

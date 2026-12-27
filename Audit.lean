@@ -545,3 +545,11 @@ import Goldbach
 #print axioms ResidueWindow.lift_iff
 #print axioms ResidueWindow.hits_eq
 #print axioms ResidueWindow.window
+#print axioms AliasMoments.cut
+#print axioms AliasMoments.separated
+#print axioms AliasMoments.two_rows
+#print axioms AliasMoments.unique
+#print axioms AliasMoments.parity
+#print axioms AliasMoments.geom
+#print axioms AliasMoments.charge_le
+#print axioms AliasMoments.total_charge

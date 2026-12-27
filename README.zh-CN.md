@@ -6,6 +6,12 @@
 
 [两种构造与证明](Seams.md)给出用 OpenAI 新框架的不相交取值窗口计算有序素数对个数的方法。另有一条独立的经典解析证明。对 $q=2^s\ge64$，只用 $q/8$ 个奇本原特征、高度不超过 $4s+44$ 的非平凡零点，可同时恢复所有和不超过 $q/12$ 的**每一对素数**。各特征共有的加法项经投影抵消。[两份](SeamCount.lean) [Lean 证明](QuarterZeros.lean)覆盖有限转换，解析估计和上同调输入另列。[区间核验数据](sector-results.json) · [复现脚本](certify_sector.py)
 
+## 高度小于 1，恢复范围跨越多个周期
+
+对充分大的 $q=2^s$，取 $X=Kq$，其中 $1\le K\le 10^{-12}\sqrt{\log q}$。[跨周期恢复](BeyondPeriod.md)只用**同一导子下高度不超过 $19/20$ 的零点**。奇、偶两类本原特征分开正负号，多个矩分开同一剩余类中的整数。预先试除到 $(2X)^{1/8}$ 时，合计只需 $O(X/\log X)$ 个加权和，聚合数据总量为 $O(X)$ 位。另一个版本不需要试除，适用范围较短，位数要求较高。这些是渐近结论。
+
+[矩和总量的 Lean 证明](AliasMoments.lean) · [合成扰动的有限检查](verify_beyond.py) · [稀疏傅里叶取样](SparseFourier.md) · [一般已知支撑的下界](SparseObstruction.md) · [高度 8 的单一测试](SparseGaussian.md)
+
 ## 零点高度和特征数量
 
 * **高度 3，无需 GRH。** 对 $q=2^s\ge64$，从 $q/8$ 个奇本原特征恢复到 $q/8$ 的所有有序素数对。[证明](HeightThree.md)把两列剩余类的正负误差分别估计，允许额外平均误差 $B/128$。[Lean 判定](HeightThree.lean) · [247 个零点定位区间](height-three.json) · [独立复核](height_three.py)

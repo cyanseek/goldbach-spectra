@@ -64,3 +64,4 @@ public import Reflected
 public import HeightThree
 public import ResidueBudget
 public import ResidueWindow
+public import AliasMoments

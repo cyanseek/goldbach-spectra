@@ -1,0 +1,14 @@
+python-flint 0.9.0 precision 320
+Relative error throughout the stated range 0.023483276367187500000000000000000000000000000000000000000000000000000000000000000000000000000000
+Full Fourier-to-kernel identity and all dyadic averaging cases at N=32 passed.
+Signed orbit projection, inverse rows and offset passed with q=256.
+t=0 remaining=64 m=32768 slope=1 eliminated=62
+t=1 remaining=2 m=16384 slope=257 eliminated=2
+N=4194304 k=64 row_upper=98304 gain_upper=1.174e+08 observed_error_upper=182
+t=0 remaining=36 m=32768 slope=513 eliminated=36
+N=16777216 k=36 row_upper=65536 gain_upper=7.158e+08 observed_error_upper=363
+q=256 presieve=1 cover_closed=32 coordinates=32
+q=1024 presieve=2 cover_closed=128 coordinates=128
+q=16384 presieve=2 cover_closed=2048 coordinates=2048
+q=65536 presieve=3 cover_closed=7279 coordinates=8192
+q=262144 presieve=4 cover_closed=29085 coordinates=32768

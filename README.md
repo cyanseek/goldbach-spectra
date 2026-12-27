@@ -8,6 +8,12 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 [The two constructions and their proofs](Seams.md) extract the ordered representation count from disjoint arithmetic windows in the new OpenAI framework. Independently, for $q=2^s\ge64$, the nontrivial zeros through height $4s+44$ of just $q/8$ odd primitive characters recover **every pair** for all sums up to $q/12$. A common additive term disappears under projection. The [Lean](SeamCount.lean) [proofs](QuarterZeros.lean) handle the finite transfer, with the analytic estimates and cohomology inputs identified separately. [Interval certificates](sector-results.json) · [Reproduce](certify_sector.py)
 
+## Beyond a full period with zeros below height one
+
+For sufficiently large $q=2^s$, take $X=Kq$ with $1\le K\le 10^{-12}\sqrt{\log q}$. The [new reconstruction](BeyondPeriod.md) uses **height $19/20$ at that single conductor**. Odd and even primitive characters separate the signs. Polynomial moments separate repeated residues. A preliminary divisibility filter through $(2X)^{1/8}$ gives $O(X/\log X)$ weighted sums and $O(X)$ aggregated bits in total. A second version omits the filter with a shorter range and a larger bit budget. These bounds are asymptotic.
+
+[Lean moment and cost bounds](AliasMoments.lean) · [Finite tests with synthetic errors](verify_beyond.py) · [Sparse Fourier sampling](SparseFourier.md) · [Lower bound for arbitrary known supports](SparseObstruction.md) · [One common height-eight test](SparseGaussian.md)
+
 ## How low can the zeros be?
 
 * **Height 3, with no GRH.** For $q=2^s\ge64$ recover all ordered pairs up to $q/8$ from the $q/8$ odd primitive characters. The [proof](HeightThree.md) centers the signed errors of two residue progressions and permits extra mean error $B/128$. [Lean decision rule](HeightThree.lean) · [247 root brackets](height-three.json) · [Independent replay](height_three.py)
