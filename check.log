@@ -1,9 +1,10 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-3550e75d0e64d83dbe638199f92e951ba5be342c136b23d8191328c829aaf619  Audit.lean
+a70b81aef76ed371166000d46835403de62ab64a91425ffc2ea60b5f74e372e9  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
 58794ecb79721739404bd20debf2c6ce7f22414409c74758149dfbc413bbbed4  CountingBound.lean
+3061bcfb309cc3009849cfbb7cab60d91ac67a45fc33fba57e0b4c77142652c4  DefantCube.lean
 25b79bcfe30cfcea6c151d896adb15bf43f2db63c82a089956e22b62d37ba97e  Defant.lean
 a96d9f8c0c3a4f1dc99f256c0497b98bcccc7213f070f65eb1ee413a7a554522  DefantPrime.lean
 3921ca3ea4716ca436467d966bd1306b84d74c9f5e5b2a3c9a7e08b8ce8a43bc  DefantSquare.lean
@@ -12,7 +13,7 @@ e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbac
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-91ed7a96b3e49c07dd5dce7849fe0b4861e35a20e4f2a73c1fbaf68812e95cfa  Goldbach.lean
+932c40ec4d5c602d8c73313abb2c1585c8340bfbfc52203ce464934542b537e2  Goldbach.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
 cc0ca533901fde51b8d5d5577731df1d83bbeb6744f666de182c8952661a2f18  NearRecord.lean
@@ -403,3 +404,13 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'RecordPairs.span_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RecordPairs.local_gram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RecordPairs.gram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.S_two_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.S_prime_mul_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.S_cube_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.no_cube_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.no_cube_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.no_cube_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.two_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.real_product_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.no_cube_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defant.cube_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]

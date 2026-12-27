@@ -358,3 +358,13 @@ import Goldbach
 #print axioms RecordPairs.span_lower_bound
 #print axioms RecordPairs.local_gram_lower_bound
 #print axioms RecordPairs.gram_lower_bound
+#print axioms Defant.S_two_repeats
+#print axioms Defant.S_prime_mul_lower
+#print axioms Defant.S_cube_lower
+#print axioms Defant.no_cube_one
+#print axioms Defant.no_cube_gap
+#print axioms Defant.no_cube_two
+#print axioms Defant.two_discount
+#print axioms Defant.real_product_cost
+#print axioms Defant.no_cube_product
+#print axioms Defant.cube_of_inputs

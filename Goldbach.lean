@@ -44,3 +44,4 @@ public import SpanSums
 public import SpanGram
 public import RecordPairs
 public import RecordGram
+public import DefantCube
