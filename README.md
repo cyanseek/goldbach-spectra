@@ -22,6 +22,8 @@ For almost every even target one can impose squarefree conditions on both predec
 
 The limit points of $P_1(n)/\log n$ form $[1,2]$. For fixed $R=n/\operatorname{rad}(n)$ the interval is $[1,1+1/R]$. The second largest prime factor and the smallest missing prime both have ratio tending to 1. This yields (A.2) and (A.3) of [Masser and Shiu (1986)](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=19) without their additional hypothesis on balanced semiprimes. These are paper proofs with [finite Lean checks](PrimeCap.lean) including a reduction to two explicit totient comparisons.
 
+The [limits of all ordered repeated prime factors](RepeatSpectrum.md) form an infinite simplex after logarithmic normalization. It is possible that $R\sim\log n$ but every fixed normalized coordinate tends to zero. The note also classifies the joint limits by exact multiplicity. [Finite inequalities, limits and the $\ell^1$ distance in Lean](RepeatBudget.lean)
+
 ## How many genuine records occur near a primorial?
 
 The [lower bound](RecordLowerPairs.md) gives $\log F(x)\gg(\log\log x/\log\log\log x)^2$ for Euler records. In particular the count eventually exceeds every fixed power of $\log x$. A [finite Gram-matrix criterion](RecordGram.lean) is proved in Lean, including the passage from a nearby product to an actual record. The sieve and asymptotic estimates are on paper. [Exact example with 403 possible supports](verify_gram.py)

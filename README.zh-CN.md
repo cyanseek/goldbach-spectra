@@ -20,6 +20,8 @@
 
 最大素因子除以 $\log n$ 的聚点恰为 $[1,2]$。固定 $R=n/\operatorname{rad}(n)$ 时，区间为 $[1,1+1/R]$。第二大素因子、最小缺失素数除以 $\log n$ 都趋于 1。由此在没有平衡半素数附加假设的情形下得到 [Masser 与 Shiu 1986 年附录](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=19)的 (A.2) 与 (A.3)。这里给出纸面证明，并用 [Lean 验证有限步骤](PrimeCap.lean)，包括从两次比较推出所有素因子的上界。
 
+把 $R$ 的素因子按重数降序排列，取对数并除以 $\log\log n$。[全部逐坐标极限](RepeatSpectrum.md)组成一个无限维单纯形。即便 $R\sim\log n$，每一个固定坐标也可以都趋于零。文中还给出按精确重数分类的联合极限。[Lean 中的有限不等式、极限与 $\ell^1$ 距离](RepeatBudget.lean)
+
 ## 素数连乘积附近有多少真纪录
 
 [下界证明](RecordLowerPairs.md)给出 $\log F(x)\gg(\log\log x/\log\log\log x)^2$，从而真纪录的个数最终超过 $\log x$ 的任意固定次幂。[有限 Gram 矩阵判据](RecordGram.lean)及从近邻乘积到真纪录的步骤已在 Lean 中证明。筛法和渐近估计保留纸面论证。[403 个候选支撑的精确算例](verify_gram.py)

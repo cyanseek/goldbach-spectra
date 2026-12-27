@@ -55,3 +55,4 @@ public import Holes
 public import SquareWindow
 public import VCExchange
 public import Harmonic
+public import RepeatBudget

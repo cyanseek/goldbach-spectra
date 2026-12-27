@@ -453,3 +453,16 @@ import Goldbach
 #print axioms Harmonic.eliminate
 #print axioms Harmonic.dilute
 #print axioms Harmonic.eliminate_of_mass
+#print axioms RepeatBudget.full_log
+#print axioms RepeatBudget.finite_mass
+#print axioms RepeatBudget.factorial_lower
+#print axioms RepeatBudget.sum_log_lower
+#print axioms RepeatBudget.head_and_count
+#print axioms RepeatBudget.budget
+#print axioms RepeatBudget.limit_budget
+#print axioms RepeatBudget.row_limit
+#print axioms RepeatBudget.l1_defect
+#print axioms RepeatBudget.tangent_lower
+#print axioms RepeatBudget.normalized_lower
+#print axioms RepeatBudget.head_limit
+#print axioms RepeatBudget.row_limit_with_count
