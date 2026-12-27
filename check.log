@@ -1,5 +1,5 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-3a2c5f819ce846c1c8648f72748e36a031ba53dcd613123ff69b8af2cbb1787f  Audit.lean
+3550e75d0e64d83dbe638199f92e951ba5be342c136b23d8191328c829aaf619  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
@@ -12,9 +12,10 @@ e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbac
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-8c8e206a11a55225bd3aeefd34472fab087bb0f398bab03fc95becbcc4df5e18  Goldbach.lean
+91ed7a96b3e49c07dd5dce7849fe0b4861e35a20e4f2a73c1fbaf68812e95cfa  Goldbach.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
+cc0ca533901fde51b8d5d5577731df1d83bbeb6744f666de182c8952661a2f18  NearRecord.lean
 2ea7572577d598ab23dbf2c77aa55aa7915b239a1ed0fcaf8970525d7cb83333  OddPair.lean
 77392c62bf24520303a06fa92bb7e628464762aff1eb1d0da10b9baef142c632  OneSample.lean
 04b4cbd499c5fc120c779647bd34f00d330ed835764bea7e00dd22793607bb39  PowerFilter.lean
@@ -27,10 +28,19 @@ a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
 9ad5954b2baab238bb5f04b95dd68ec54b88ddd00681a632da6b90ae48ded5de  RecordCases.lean
 cc43b8b9e4323dedc4b7a5d5d1427b06dd59eec4fd8a9d2ead3e8b29d9dc998c  RecordCodes.lean
 17c03b4feb6d1ca02ba1667ac31766cac66ee5129717ea6a4f2e1d2cea8dbff4  RecordCost.lean
+3557996a0bb4a863f84289f9d3e06d02cfba588487165c5670100fb1f380c7ff  RecordGram.lean
+5b677de8db326480624dae8b85cd2bdeffbc0799f963abc8ac0ae05c77e74f0d  RecordHistogram.lean
+06c0aff335f165b64d2b90401c84b1246241f05ac8c30c1cfbef0e4f7aa3e969  RecordLift.lean
+fd3a2a6e3fc3584e0a70799835e821e5930c57147e5c86672195a24246a949cd  RecordMoments.lean
 53a6c42cad44f7e49630c390ee566065a4013fb6b977e1e10a9607d126be78f6  RecordOverlap.lean
+b702d910a589929a4ecc4ca99a8a3d07a5e3c4500503d9e64acecaf1554b7e51  RecordPairs.lean
+b98366151a9ad4408d6ff5866f748fca6c926a9252d0fb91be6a93e29d3f1ce1  RecordPreserve.lean
+34a0094ff192ead735eb07e2eda0befacf9eb8ebb8d0273ef76e1855adff29e9  RecordResidues.lean
 bd22c30635d1daa4c83b3bd1120e78c803ebf344a1b55df29bad3245859d76c1  SeamCount.lean
 e2a812f37ac95217b36d5cbf9b0dce440b3d3845776f0cc9e7a874dc376f0c7b  ShortSieve.lean
 2ffd299cb9759eeb55d6e7fa2ed1887bbbfdca5c7f4801da0e8fad254ec08d8d  SmoothModulus.lean
+9a282664e36b701cc72fab601ecd6adac918cd1de68a016f2c721952d919b83d  SpanGram.lean
+a95d3cc7606d82e945d8cd8e2f81f5c09072d8c3b56f5b8c9fc31728b68e257b  SpanSums.lean
 0ee6393cfa78343460aa6be675f354a86b75b9cc4efd97bd3782fc53f69d2a70  SparseCount.lean
 efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.lean
 5e6320969e8f4d80c4043aee65c97665f2db7467d0e8b33a8976884401e921d8  SumProduct.lean
@@ -318,3 +328,78 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'PrimeCap.all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PrimeCap.square_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PrimeCap.remove_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.log_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.finite_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.same_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.signed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.score_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.squarefree_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.score_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.score_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.rad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.reduced_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.rad_primorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.reduced_primorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.reduced_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.density_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.density_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.extra_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.positive_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.factor_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.normalized_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.count_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.lower_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.rad_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.density_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.competitor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.linear_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.two_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.score_primorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.prime_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.input_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.near_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.support_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.raw_power_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.changed_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.changed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.restore_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.same_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.lift_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordMoments.histogram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordResidues.test_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordResidues.indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordResidues.sum_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordResidues.eval_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordResidues.residue_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.fibre_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.mem_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.delete_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.projected_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.choose_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.flat_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.gram_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.energy_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpanSums.robust_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.low_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.support_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.changes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.Pairs.displacement_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.localRecords_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.local_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.exchange_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.span_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.local_gram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordPairs.gram_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

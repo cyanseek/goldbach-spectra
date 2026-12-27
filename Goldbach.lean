@@ -34,3 +34,13 @@ public import DefantSquare
 public import RecordCost
 public import PrimeSwitch
 public import PrimeCap
+public import RecordMoments
+public import RecordPreserve
+public import RecordLift
+public import NearRecord
+public import RecordResidues
+public import RecordHistogram
+public import SpanSums
+public import SpanGram
+public import RecordPairs
+public import RecordGram

@@ -16,6 +16,10 @@
 
 最大素因子除以 $\log n$ 的聚点恰为 $[1,2]$。固定 $R=n/\operatorname{rad}(n)$ 时，区间为 $[1,1+1/R]$。第二大素因子、最小缺失素数除以 $\log n$ 都趋于 1。由此在没有平衡半素数附加假设的情形下得到 [Masser 与 Shiu 1986 年附录](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=19)的 (A.2) 与 (A.3)。这里给出纸面证明，并用 [Lean 验证有限步骤](PrimeCap.lean)，包括从两次比较推出所有素因子的上界。
 
+## 素数连乘积附近有多少真纪录
+
+[下界证明](RecordLowerPairs.md)给出 $\log F(x)\gg(\log\log x/\log\log\log x)^2$，从而真纪录的个数最终超过 $\log x$ 的任意固定次幂。[有限 Gram 矩阵判据](RecordGram.lean)及从近邻乘积到真纪录的步骤已在 Lean 中证明。筛法和渐近估计保留纸面论证。[403 个候选支撑的精确算例](verify_gram.py)
+
 ## 稀疏欧拉函数纪录的和积问题
 
 $x+y$ 和 $xy$ 能同时都是稀疏欧拉函数纪录吗？**不能。** 这回答了 [Das、Eyyunni 和 Patil 的第 8 问](https://arxiv.org/pdf/1907.09923#page=20)，适用于原题的整个集合 $N_1$。设 $z=xy$，将它的每个不同素因子各去掉一次。剩下的数必须既小于 2310 又至少是 2310，矛盾。[完整 Lean 证明](SumProduct.lean)还得到更一般的两个纪录间的限制。[推导全文](SumProduct.md) · [有限整数交叉检查](verify_sum_product.py)

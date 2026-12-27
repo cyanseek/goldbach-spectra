@@ -18,6 +18,10 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 The limit points of $P_1(n)/\log n$ form $[1,2]$. For fixed $R=n/\operatorname{rad}(n)$ the interval is $[1,1+1/R]$. The second largest prime factor and the smallest missing prime both have ratio tending to 1. This yields (A.2) and (A.3) of [Masser and Shiu (1986)](https://msp.org/pjm/1986/121-2/pjm-v121-n2-p11-s.pdf#page=19) without their additional hypothesis on balanced semiprimes. These are paper proofs with [finite Lean checks](PrimeCap.lean) including a reduction to two explicit totient comparisons.
 
+## How many genuine records occur near a primorial?
+
+The [lower bound](RecordLowerPairs.md) gives $\log F(x)\gg(\log\log x/\log\log\log x)^2$ for Euler records. In particular the count eventually exceeds every fixed power of $\log x$. A [finite Gram-matrix criterion](RecordGram.lean) is proved in Lean, including the passage from a nearby product to an actual record. The sieve and asymptotic estimates are on paper. [Exact example with 403 possible supports](verify_gram.py)
+
 ## A negative answer to a sum-product question
 
 Can $x+y$ and $xy$ both be sparsely totient? **No.** This answers [Das, Eyyunni and Patil, Question 8](https://arxiv.org/pdf/1907.09923#page=20) for their full set $N_1$. The [complete Lean proof](SumProduct.lean) gives a stronger obstruction for any two records. The key quantity $xy/\operatorname{rad}(xy)$ would have to be both below 2310 and at least 2310. [Proof in five sections](SumProduct.md) · [Independent finite checks](verify_sum_product.py)
