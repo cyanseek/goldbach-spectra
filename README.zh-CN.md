@@ -24,6 +24,8 @@
 
 [下界证明](RecordLowerPairs.md)给出 $\log F(x)\gg(\log\log x/\log\log\log x)^2$，从而真纪录的个数最终超过 $\log x$ 的任意固定次幂。[有限 Gram 矩阵判据](RecordGram.lean)及从近邻乘积到真纪录的步骤已在 Lean 中证明。筛法和渐近估计保留纸面论证。[403 个候选支撑的精确算例](verify_gram.py)
 
+[利用乘积次序反转的上界](VCBounds.md)给出 $\log F(x)\ll(\log x)^{0.246}$，采用 Baker、Harman 和 Pintz 的短区间结果。换用 Li 的下界得到 $0.244$，采用经典黎曼假设得到 $0.237$。[交换和有限支撑计数](VCExchange.lean)与[分母比较](Harmonic.lean)有 Lean 核验，傅里叶分析为纸面证明。
+
 ## 最大素因子的立方
 
 [Defant 猜想 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12)涉及每一个大于 1 的纪录 $n$ 及其最大素因子 $p$。[全范围论证](DEFANT-CUBE-RH.md)使用[经典黎曼猜想这一外部输入](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)，推出 $p^3\nmid n$。[独立论证](DEFANT-CUBE.md)在不用 RH 的情况下覆盖所有 $r\le22$，也覆盖 $p\le3\cdot10^9$ 的全部阶数。[列明两个输入的 Lean 归约](DefantCube.lean) · [整数检查](check_defant_cube.cpp) · [三素数积的更短区间](PRIME-PRODUCT-WINDOWS.md)

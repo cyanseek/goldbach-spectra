@@ -1,5 +1,5 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-8ab74b564fe1c2d4dd71030acc99798322d9c3dc0fcf2c32ba3bc394c658e1dc  Audit.lean
+c136d6423216fd303b281b8c143ff11d87dc782233ba9ac2171949f4c8619913  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
@@ -17,7 +17,8 @@ c281f8a6893ac5fc1b663ce6be701c504a1acc7d27f6b6ecb1ed8935319c924c  EqualCountReco
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-98eb9a54b3c0c66fd1b5e2032d71d0ce90cc1a34b92d4e8f87ea20ed977008a5  Goldbach.lean
+0d37cdcb3bedf1ccf06c4da4d7d71fa3fa46b6a74a23738beefe6b2df89eef0c  Goldbach.lean
+760a48fe15222ba5c0b6c1cdc01a9be35ee4254a77a009e28f51dd047543e370  Harmonic.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
 8f976df834a0562ac95465aa522b441e667b2a9a584b25f3ff901af1ed557839  Holes.lean
 4afc53954399fcb30041afb066310ddf3a479c0a6da903e67829a11cab000644  LocalRank.lean
@@ -54,6 +55,7 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 8a16554512fe36c2c1e0e0b792370176a5d7eeb088aa0a8a86c3394bd458259b  SquareWindow.lean
 5e6320969e8f4d80c4043aee65c97665f2db7467d0e8b33a8976884401e921d8  SumProduct.lean
 5a8a5d28d217da85d2aa2733845a99b8fa5ab62f66833003a6d797121321ee7f  ThirdWindow.lean
+0a5151732021991b7f59b0f82b1d2841f527afb550023235bc96d28e6b2143af  VCExchange.lean
 'Capacity.monic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.insert_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -488,3 +490,22 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'SquareWindow.cost_even' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SquareWindow.single' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SquareWindow.one_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VCExchange.totient_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VCExchange.obstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VCExchange.shattered_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VCExchange.no_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VCExchange.trace_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VCExchange.example_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.factor' depends on axioms: [propext, Quot.sound]
+'Harmonic.gcd_product' depends on axioms: [propext, Quot.sound]
+'Harmonic.gcd_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.gcd_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.mean_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.dilute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonic.eliminate_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

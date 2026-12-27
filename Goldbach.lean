@@ -53,3 +53,5 @@ public import RecordWindow
 public import EqualCountRecord
 public import Holes
 public import SquareWindow
+public import VCExchange
+public import Harmonic

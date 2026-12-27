@@ -26,6 +26,8 @@ The limit points of $P_1(n)/\log n$ form $[1,2]$. For fixed $R=n/\operatorname{r
 
 The [lower bound](RecordLowerPairs.md) gives $\log F(x)\gg(\log\log x/\log\log\log x)^2$ for Euler records. In particular the count eventually exceeds every fixed power of $\log x$. A [finite Gram-matrix criterion](RecordGram.lean) is proved in Lean, including the passage from a nearby product to an actual record. The sieve and asymptotic estimates are on paper. [Exact example with 403 possible supports](verify_gram.py)
 
+An [upper bound by order reversal](VCBounds.md) gives $\log F(x)\ll(\log x)^{0.246}$ using the Baker–Harman–Pintz short-interval estimate. The note also derives exponents $0.244$ with Li's lower count and $0.237$ with classical RH. The [exchange and finite support bound](VCExchange.lean) and [denominator comparison](Harmonic.lean) are checked in Lean. The Fourier argument is on paper.
+
 ## The cube of the largest prime factor
 
 [Defant's Conjecture 2](https://math.colgate.edu/~integers/p18/p18.pdf#page=12) concerns every record $n>1$ with largest prime factor $p$. [The full-range argument](DEFANT-CUBE-RH.md) excludes $p^3\mid n$ using classical RH as an [external input](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). [The independent argument](DEFANT-CUBE.md) covers every $r\le22$ and also every $p\le3\cdot10^9$ without RH. [Lean reduction with explicit inputs](DefantCube.lean) · [Finite test](check_defant_cube.cpp) · [Shorter prime-product intervals](PRIME-PRODUCT-WINDOWS.md)
