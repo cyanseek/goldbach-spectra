@@ -30,6 +30,8 @@
 
 ## 哪些乘积一定是纪录
 
+对任意素数 $5\le p<v$，若 $(v-p)^2<2(p-1)$，从截至 $v$ 的素数连乘积删去 $p$ 后仍是纪录。[平方判据](Holes.md) · [Lean](SquareWindow.lean) · [5,459,732 组证书计数](verify_square.py)
+
 [分离多项式](Holes.md)给出从素数连乘积删去若干指定素数后仍为纪录的条件。[另一个完整判据](EqualCountRecord.lean)覆盖同一素因子数的一整段整数，并有[局部计数的匹配上下界](RecordLocalScale.md)。对 Schemmel 纪录，给定 $p>r$，最大素因子为 $p$ 且其指数恰好为二的纪录存在，当且仅当下一素数大于 $p+r$。[证明](DEFANT-SHARP.md) · [完整 Lean](DefantSharp.lean)
 
 ## 稀疏欧拉函数纪录的和积问题

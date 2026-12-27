@@ -32,6 +32,8 @@ The [lower bound](RecordLowerPairs.md) gives $\log F(x)\gg(\log\log x/\log\log\l
 
 ## Which products are records?
 
+For primes $5\le p<v$, the primorial through $v$ with $p$ removed is a record if $(v-p)^2<2(p-1)$. [Square window](Holes.md) · [Lean](SquareWindow.lean) · [5,459,732 certified pairs](verify_square.py)
+
 A [separating polynomial](Holes.md) gives a record after prescribed omissions from a primorial. A [second exact test](EqualCountRecord.lean) covers a whole interval with the same number of prime factors, with [matching local counting estimates](RecordLocalScale.md) on paper. For Schemmel records, the [sharp exponent criterion](DEFANT-SHARP.md) gives a record whose largest prime $p>r$ occurs twice exactly when the next prime is greater than $p+r$. [Complete Lean proof](DefantSharp.lean)
 
 ## A negative answer to a sum-product question

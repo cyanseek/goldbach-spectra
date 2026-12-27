@@ -52,3 +52,4 @@ public import DefantSharp
 public import RecordWindow
 public import EqualCountRecord
 public import Holes
+public import SquareWindow

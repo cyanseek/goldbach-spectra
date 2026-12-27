@@ -428,3 +428,9 @@ import Goldbach
 #print axioms Holes.many_holes
 #print axioms Holes.exchanged
 #print axioms Holes.one_hole
+#print axioms SquareWindow.inverse_cost
+#print axioms SquareWindow.exchange_product
+#print axioms SquareWindow.exchange_data
+#print axioms SquareWindow.cost_even
+#print axioms SquareWindow.single
+#print axioms SquareWindow.one_hole
