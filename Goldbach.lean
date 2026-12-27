@@ -26,3 +26,5 @@ public import RecordOverlap
 public import RecordCases
 public import SumProduct
 public import ThirdWindow
+public import SeamCount
+public import QuarterZeros

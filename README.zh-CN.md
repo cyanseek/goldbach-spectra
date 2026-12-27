@@ -2,6 +2,10 @@
 
 [English](README.md) · [Lean 声明与公理核验](check.log) · [取样与容量](Capacity.md)
 
+## 从算术上同调到有限高度零点公式
+
+[两种构造与证明](Seams.md)给出用 OpenAI 新框架的不相交取值窗口计算有序素数对个数的方法。另有一条独立的经典解析证明。对 $q=2^s\ge64$，只用 $q/8$ 个奇本原特征、高度不超过 $4s+44$ 的非平凡零点，可同时恢复所有和不超过 $q/12$ 的**每一对素数**。各特征共有的加法项经投影抵消。[两份](SeamCount.lean) [Lean 证明](QuarterZeros.lean)覆盖有限转换，解析估计和上同调输入另列。[区间核验数据](sector-results.json) · [复现脚本](certify_sector.py)
+
 ## 稀疏欧拉函数纪录的和积问题
 
 $x+y$ 和 $xy$ 能同时都是稀疏欧拉函数纪录吗？**不能。** 这回答了 [Das、Eyyunni 和 Patil 的第 8 问](https://arxiv.org/pdf/1907.09923#page=20)，适用于原题的整个集合 $N_1$。设 $z=xy$，将它的每个不同素因子各去掉一次。剩下的数必须既小于 2310 又至少是 2310，矛盾。[完整 Lean 证明](SumProduct.lean)还得到更一般的两个纪录间的限制。[推导全文](SumProduct.md) · [有限整数交叉检查](verify_sum_product.py)
