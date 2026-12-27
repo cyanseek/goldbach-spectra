@@ -28,6 +28,12 @@ The [two translated spectra](ShiftedGoldbach.md) give a uniform second moment fo
 
 The [sharp denominator threshold](Resonance.md) extends the formula to every fixed real frequency by choosing a nearby rational. For the original rational main term, denominators up to $X^{3/4-\epsilon}$ are admissible under the same hypothesis. For every fixed $B$ the range $X^{3/4}/(\log X)^B$ fails **unconditionally**. A primorial product gives the transition including the endpoint. [Local mean square and nearby fractions in Lean](Resonance.lean) · [Exact checks](verify_resonance.py)
 
+## What can a Goldbach summand generate?
+
+Put $A=\{p-1:p,\ N-p\ \text{prime}\}$. For any fixed $B>0$, outside $O_B(X/\log^B X)$ even $N\in[X,2X]$, the [set of values $ab+c$](PredecessorExpansion.md) differs by $o(N^2)$ integers from the allowable classes through $N^2$. If $3\mid N$ these are the even numbers. If $N\equiv1,2\pmod3$, these are respectively the classes $2,0\bmod6$. This gives densities **1/2 and 1/6**. A logarithmic phase estimate with the frequency chosen separately for each target bridges the scales $N$ and $N^2$.
+
+The same exceptional count allows [ratios and multiplicative collisions](Predecessor.md), a [joint Erdős–Kac law for both shifted endpoints](Kac.md), [geometric progressions of gaps and rough complements](PacketModel.md), and [three bounds for radicals on every coprime splitting](Radicals.md). These and [the seven simultaneous tests](Contact.md) reach the numerical thresholds of 19 linked questions **on a density-one set**. None of these deductions needs GRH. [Finite expansion and moment identities](PrimeExpansion.lean) · [Ratio reductions](Predecessor.lean) · [Packet checks](verify_packets.py) · [Inversion checks](verify_sumproduct.py)
+
 ## Quadratic residues of the summands
 
 [An exact rank test](ResidueWindow.md) includes prime-power lifts and the contribution of a prime equal to the modulus. For almost all even $N$, every shift of a square-root window for $p(N-p)\bmod q$ has the expected count to any fixed relative accuracy, apart from $O_\epsilon(\sqrt Q)$ primes per block $q\in[Q,2Q)$ in $[N^{1/4},\sqrt N]$. The [sieve proof](WindowSieve.md) attains the right order for large reflected subsets and explains the distinction from the entire sample. [Lean rank and lifts](ResidueWindow.lean) · [Finite sieve estimates](ResidueBudget.lean) · [Rank checks](verify_residue.py) · [Moment checks](verify_budget.py)

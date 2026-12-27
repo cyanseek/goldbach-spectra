@@ -1,6 +1,6 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 eae33e038282987c98710a27ff7b862401be4e752b06fc79ef6884b7b22bd425  AliasMoments.lean
-98256fa20709d4b14197052e3ea1292d3b49b56a6ad7a06a35f82ef107331af2  Audit.lean
+c26f26c22d07223ffe000a0b5ba38674da76fb7f877c6a2775fd107cd15df1f6  Audit.lean
 483c66f3d0af43aed267b6703969128380ec2610b967253740bd600757243462  Boundary.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 002d993d8ca18e37b0d2e73d99b100bddc6de243d03b75f4b727f570fe1ee0c6  CheckWindow.lean
@@ -19,7 +19,7 @@ c281f8a6893ac5fc1b663ce6be701c504a1acc7d27f6b6ecb1ed8935319c924c  EqualCountReco
 fb076a80af254c4335dd97129d05fa544d1184e69365ebbd9067258462cecb63  FixedWindow.lean
 bc47574685ade81de821aae72003484d9fc91ff4b4855fdbfc53303fc72d63de  FullResidues.lean
 084bdd7c3530b2e4ef00be77bf4b25ba4a9005198ef02c69fe93d65db4799885  GevreyTail.lean
-4213c44c0902f0ce5b72424a67041ae23e3b004664eae77c84528d31371b15db  Goldbach.lean
+a6c9754e30c3cb86f98821a04dc740177675e2686fb26dee55e6dae06deb1e18  Goldbach.lean
 760a48fe15222ba5c0b6c1cdc01a9be35ee4254a77a009e28f51dd047543e370  Harmonic.lean
 a34779830578f58746dd71e29c2fe27a9bb18ae96de7f7b90118599c5306f606  HeightThree.lean
 075c7fabcb508bca80022b3fc509bf80bf09b98bb628d4a4a1f8a5835228600c  HighSamples.lean
@@ -29,14 +29,18 @@ eebc92eb1259ad30611cfe9ec44ab1379dcd822a4e27eafb4feeee91e23ceed7  Matched.lean
 cc0ca533901fde51b8d5d5577731df1d83bbeb6744f666de182c8952661a2f18  NearRecord.lean
 2ea7572577d598ab23dbf2c77aa55aa7915b239a1ed0fcaf8970525d7cb83333  OddPair.lean
 77392c62bf24520303a06fa92bb7e628464762aff1eb1d0da10b9baef142c632  OneSample.lean
+3bff2e36c6ebbcc402f3afb7a7edbd416d175ce32ca3b2594a0a58c8142e217a  PacketModel.lean
 ee23870d0224a52168fd60815731220c402483869c613188ff5e41714896ddb7  PairEnergy.lean
 04b4cbd499c5fc120c779647bd34f00d330ed835764bea7e00dd22793607bb39  PowerFilter.lean
+10c4f70e889e19498e9ef2ddaf10d054799053f61cbf89557370bbd7ddcacc78  Predecessor.lean
 1f7dc1bb2c40c13a67eee9d0cfa5989102ca8cfc54fef78cb4d5026b41e95350  PrimeCap.lean
 152765f538e735091a6389b524e5eada9944121514711f7258b98c6cd0814378  PrimeEntropy.lean
+5c2ed1052373e07ddf69636ee5594e854bb0031cd6553ff30b37654e1f362ede  PrimeExpansion.lean
 c45a0bdcf132ad03ccf0d912a88ca7e51bdb5f2972c5c28ded646b2f6bfd3f92  PrimeSwitch.lean
 ec4592299b8de46a9c7e613549383f66f5d7a29d790dac442ca8c0b1614a7c95  Profiles.lean
 a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
 1b6fa8c322a1d751862f918e45460e0434cfdb27c8d1076fba5fa307bfdfa55f  QuarterZeros.lean
+729894f1482a9f22812d23493839752546b7e78b598357930fe844ee3958548d  Radicals.lean
 9ad5954b2baab238bb5f04b95dd68ec54b88ddd00681a632da6b90ae48ded5de  RecordCases.lean
 cc43b8b9e4323dedc4b7a5d5d1427b06dd59eec4fd8a9d2ead3e8b29d9dc998c  RecordCodes.lean
 17c03b4feb6d1ca02ba1667ac31766cac66ee5129717ea6a4f2e1d2cea8dbff4  RecordCost.lean
@@ -619,3 +623,40 @@ efffbe20f515b6fd49bc90a84e22d02cae6b9ce1257c5aec8596ffc928d77640  SparseTotient.
 'AliasMoments.geom' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AliasMoments.charge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AliasMoments.total_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.at_most_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.inclusion' depends on axioms: [propext]
+'PacketModel.gap_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.count_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.omega_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.rough_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketModel.surplus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Predecessor.mul_identity' depends on axioms: [propext]
+'Predecessor.circle_identity' depends on axioms: [propext, Quot.sound]
+'Predecessor.circle_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Predecessor.no_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Predecessor.red_mul' depends on axioms: [propext, Quot.sound]
+'Predecessor.line_iff' depends on axioms: [propext, Quot.sound]
+'Predecessor.rectangle' depends on axioms: [propext, Quot.sound]
+'Predecessor.circles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Predecessor.reduction_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Predecessor.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.local_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.mass_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.collision_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.local_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.coincident' depends on axioms: [propext]
+'PrimeExpansion.same_side' depends on axioms: [propext]
+'PrimeExpansion.pairing_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeExpansion.reflected_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadicalSplits.factors_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadicalSplits.coprime_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadicalSplits.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadicalSplits.reduced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadicalSplits.difference' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -26,6 +26,12 @@
 
 [分母的精确门槛](Resonance.md)给出每个固定实频率的公式，主项采用邻近的低分母有理数。在同一假设下，直接采用原有理主项可以统一处理 $X^{3/4-\epsilon}$ 以内的分母。对任何固定的 $B$，扩大到 $X^{3/4}/(\log X)^B$ 便有**无条件反例**。奇素数连乘积决定过渡位置及临界点。[局部均方与邻近分数的 Lean 证明](Resonance.lean) · [精确检查](verify_resonance.py)
 
+## 从真实素数对生成的整数
+
+令 $A=\{p-1:p,\ N-p\ \text{都是素数}\}$。任取固定 $B>0$，在 $[X,2X]$ 中除去 $O_B(X/\log^B X)$ 个例外偶数后，[所有 $ab+c$ 的集合](PredecessorExpansion.md)和 $N^2$ 以内的许可整数只相差 $o(N^2)$ 项。若 $3\mid N$，许可整数是所有偶数。若 $N$ 除以 3 余 1 或 2，许可整数分别是模 6 余 2 或 0 的数。覆盖比例分别趋向 **1/2 和 1/6**。关键是允许随目标选取对数相位的频率，把素数分布的 $N$ 尺度接到乘积的 $N^2$ 尺度。
+
+同一例外上界下，还有[小比值和乘法碰撞](Predecessor.md)、[两端平移后的联合 Erdős–Kac 定律](Kac.md)、[中心等比数列和粗数补项](PacketModel.md)及[所有互素拆分的三项根基界](Radicals.md)。加上[已有的七项测试](Contact.md)，共在**密度为一的目标集**上达到 19 个关联题面的数值门槛。以上均不依赖 GRH，尚有例外偶数。[和积与矩的有限恒等式](PrimeExpansion.lean) · [比值化简](Predecessor.lean) · [等比数列验证](verify_packets.py) · [反演验证](verify_sumproduct.py)
+
 ## 加数的二次剩余
 
 [精确秩判据](ResidueWindow.md)处理了素数幂提升和素数恰等于模数的情形。对几乎所有偶数 $N$，在 $[N^{1/4},\sqrt N]$ 内每个 $[Q,2Q)$ 区间中，除至多 $O_\epsilon(\sqrt Q)$ 个素模数外，$p(N-p)\bmod q$ 的平方根长度窗口对所有平移都达到任意给定的相对精度。[筛法证明](WindowSieve.md)还给出对称大子集内的匹配例子，完整样本能否消除例外仍待证。[秩和提升的 Lean 证明](ResidueWindow.lean) · [有限筛估计](ResidueBudget.lean) · [秩复核](verify_residue.py) · [矩复核](verify_budget.py)

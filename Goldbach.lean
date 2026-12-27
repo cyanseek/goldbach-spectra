@@ -65,3 +65,7 @@ public import HeightThree
 public import ResidueBudget
 public import ResidueWindow
 public import AliasMoments
+public import PacketModel
+public import Predecessor
+public import PrimeExpansion
+public import Radicals
