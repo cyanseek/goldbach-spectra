@@ -10,6 +10,8 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 ## How low can the zeros be?
 
+* **Height 3, with no GRH.** For $q=2^s\ge64$ recover all ordered pairs up to $q/8$ from the $q/8$ odd primitive characters. The [proof](HeightThree.md) centers the signed errors of two residue progressions and permits extra mean error $B/128$. [Lean decision rule](HeightThree.lean) · [247 root brackets](height-three.json) · [Independent replay](height_three.py)
+
 * **Height 8, with no GRH.** For every $q=2^s\ge64$ the same $q/8$ characters recover all primes and ordered pairs through $q/8$. A [Gaussian test](Gaussian.md) introduces an inverse residue. A [two-equation decoder in Lean](Reflected.lean) removes it. [Interval checks](verify_gaussian.py) cover $q=64,128,256,512$ with [775 directly enclosed zeros](gaussian-results.json).
 * **Below height 1.** [Positive translates](GaussianBarrier.md) give height $19/20$ through $q/2^{20}$ for $s\ge6000$. A harmonic-measure bound rules out height at most $0.64$ under the stated polynomial growth and uniform absolute tail requirements. [Constant checks](verify_band.py)
 * **Fewer characters.** To recover through $q$, [one real test](Aliasing.md) needs $O(q/\log q)$ characters, height $O(\log q)$ and $O(\log q)$ bits per packet. The lower bound is for independent binary labels. [Finite decoding checks](verify_alias.py)
@@ -19,6 +21,10 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 The [two translated spectra](ShiftedGoldbach.md) give a uniform second moment for a rational phase and intervals chosen separately for each target. With the Dirichlet case of [OpenAI, Theorem 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf), thirteen public comparisons hold outside $O(\sqrt X\log^C X)$ targets, and four neighbours of a single pair can be sifted up to a power of $N$ outside $O_\epsilon(X^{1/2+\epsilon})$ targets. A second route to the comparisons uses a larger exceptional set. [Circle estimate in Lean](Shifted.lean) · [Exact local identity](Matched.lean) · [Arithmetic checks](verify_shifted.py)
 
 The [sharp denominator threshold](Resonance.md) extends the formula to every fixed real frequency by choosing a nearby rational. For the original rational main term, denominators up to $X^{3/4-\epsilon}$ are admissible under the same hypothesis. For every fixed $B$ the range $X^{3/4}/(\log X)^B$ fails **unconditionally**. A primorial product gives the transition including the endpoint. [Local mean square and nearby fractions in Lean](Resonance.lean) · [Exact checks](verify_resonance.py)
+
+## Quadratic residues of the summands
+
+[An exact rank test](ResidueWindow.md) includes prime-power lifts and the contribution of a prime equal to the modulus. For almost all even $N$, every shift of a square-root window for $p(N-p)\bmod q$ has the expected count to any fixed relative accuracy, apart from $O_\epsilon(\sqrt Q)$ primes per block $q\in[Q,2Q)$ in $[N^{1/4},\sqrt N]$. The [sieve proof](WindowSieve.md) attains the right order for large reflected subsets and explains the distinction from the entire sample. [Lean rank and lifts](ResidueWindow.lean) · [Finite sieve estimates](ResidueBudget.lean) · [Rank checks](verify_residue.py) · [Moment checks](verify_budget.py)
 
 ## Several tests on the same Goldbach pair
 

@@ -252,9 +252,16 @@ real weight gives collinear columns for these two positions as
 soon as both are admitted. Arbitrary real amplitudes cannot be
 recovered uniformly, even if restricted to a positive box with
 nonempty interior. Conjugate packets cannot increase this rank.
-For constant equal weights even independent binary labels at these
-positions coincide after interchanging them. Our one-test result
-uses a varying weight and a discrete set of amplitudes.
+For a binary collision under equal weights at the two positions,
+take $X=m+1$. No higher powers of either position occur through
+$Y=3X/2$. Both positions are eligible for independent labels.
+Indeed $m=2^j$ with $j\ge4$. An odd exponent greater than one in
+$u^d=2^j\pm1$ would give a nontrivial odd factor of $2^j$ on
+factoring $u^d\mp1$. A square is excluded for the minus sign modulo
+eight, and for the plus sign its root would be between two powers
+of two differing by two, forcing $j=3$. Exchanging the two labels
+leaves the measurements unchanged. Our one-test result uses a varying
+weight and a discrete set of amplitudes.
 
 **Independent bits and bounded precision.** Suppose a decoder has to
 work for every assignment of the independent bits in §1, using $d$

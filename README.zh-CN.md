@@ -8,6 +8,8 @@
 
 ## 零点高度和特征数量
 
+* **高度 3，无需 GRH。** 对 $q=2^s\ge64$，从 $q/8$ 个奇本原特征恢复到 $q/8$ 的所有有序素数对。[证明](HeightThree.md)把两列剩余类的正负误差分别估计，允许额外平均误差 $B/128$。[Lean 判定](HeightThree.lean) · [247 个零点定位区间](height-three.json) · [独立复核](height_three.py)
+
 * **高度 8，无需 GRH。** 对每个 $q=2^s\ge64$，同一组 $q/8$ 个特征可恢复到 $q/8$ 的全部素数和有序素数对。[高斯测试](Gaussian.md)引入逆剩余类，[二元联立的 Lean 证明](Reflected.lean)将它消去。对模数 64、128、256、512 的[区间核验](verify_gaussian.py)直接包围 [775 个零点](gaussian-results.json)。
 * **高度低于 1。** 当 $s\ge6000$ 时，[正平移](GaussianBarrier.md)把恢复到 $q/2^{20}$ 所需的高度降到 $19/20$。若增长指数和整条临界带上的绝对尾界满足文中条件，调和测度给出高度必须大于 $0.64$ 的限制。[常数复核](verify_band.py)
 * **减少特征数。** [单一实测试](Aliasing.md)以 $O(q/\log q)$ 个特征、$O(\log q)$ 高度和每包 $O(\log q)$ 位精度恢复到 $q$。匹配的下界适用于独立二值标签模型。[有限解码检验](verify_alias.py)
@@ -17,6 +19,10 @@
 [两份平移频谱的乘积](ShiftedGoldbach.md)允许每个偶数单独选择计数区间。采用 [OpenAI 定理 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf)的狄利克雷情形，13 个公开问题的相应结论在共同的 $O(\sqrt X\log^C X)$ 例外集外成立。同一对素数的四个邻数可筛到 $N$ 的固定正次幂，例外为 $O_\epsilon(X^{1/2+\epsilon})$。文中另给例外集较大的第二条路线。[圆周估计 Lean](Shifted.lean) · [局部恒等式](Matched.lean) · [算术核验](verify_shifted.py)
 
 [分母的精确门槛](Resonance.md)给出每个固定实频率的公式，主项采用邻近的低分母有理数。在同一假设下，直接采用原有理主项可以统一处理 $X^{3/4-\epsilon}$ 以内的分母。对任何固定的 $B$，扩大到 $X^{3/4}/(\log X)^B$ 便有**无条件反例**。奇素数连乘积决定过渡位置及临界点。[局部均方与邻近分数的 Lean 证明](Resonance.lean) · [精确检查](verify_resonance.py)
+
+## 加数的二次剩余
+
+[精确秩判据](ResidueWindow.md)处理了素数幂提升和素数恰等于模数的情形。对几乎所有偶数 $N$，在 $[N^{1/4},\sqrt N]$ 内每个 $[Q,2Q)$ 区间中，除至多 $O_\epsilon(\sqrt Q)$ 个素模数外，$p(N-p)\bmod q$ 的平方根长度窗口对所有平移都达到任意给定的相对精度。[筛法证明](WindowSieve.md)还给出对称大子集内的匹配例子，完整样本能否消除例外仍待证。[秩和提升的 Lean 证明](ResidueWindow.lean) · [有限筛估计](ResidueBudget.lean) · [秩复核](verify_residue.py) · [矩复核](verify_budget.py)
 
 ## 在同一对素数上同时筛选
 

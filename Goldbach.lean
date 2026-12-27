@@ -61,3 +61,6 @@ public import Matched
 public import DefantWindow
 public import Resonance
 public import Reflected
+public import HeightThree
+public import ResidueBudget
+public import ResidueWindow

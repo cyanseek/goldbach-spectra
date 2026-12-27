@@ -1,5 +1,7 @@
 # Prime labels from Dirichlet zeros of constant height
 
+The [height-three theorem](HeightThree.md) improves the cutoff at the same recovery length, with a smaller error tolerance and a four-conductor interval check. The height-eight proof below is entirely analytic.
+
 For every $q=2^s$, $s\ge6$, take the odd primitive characters modulo $q$.
 Write $M=q/8$, $m=2M$, $L=4M$, $x=\log M$ and $B=x/M^2$.
 In particular $x>2$. The following uses the actual complex nontrivial
