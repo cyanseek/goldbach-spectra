@@ -8,6 +8,10 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 [The two constructions and their proofs](Seams.md) extract the ordered representation count from disjoint arithmetic windows in the new OpenAI framework. Independently, for $q=2^s\ge64$, the nontrivial zeros through height $4s+44$ of just $q/8$ odd primitive characters recover **every pair** for all sums up to $q/12$. A common additive term disappears under projection. The [Lean](SeamCount.lean) [proofs](QuarterZeros.lean) handle the finite transfer, with the analytic estimates and cohomology inputs identified separately. [Interval certificates](sector-results.json) · [Reproduce](certify_sector.py)
 
+## Several tests on the same Goldbach pair
+
+For almost every even target one can impose squarefree conditions on both predecessors, sieve four neighbours and avoid square divisors of the product minus one, **all on the same central pairs**. [The joint estimate](Contact.md) and [three pair-energy expansions](PairEnergy.md) allow a common exceptional set of size $O_A(X/\log^A X)$ in $[X,2X]$ for any fixed $A$. The exact laws at moduli 2, 3 and 4 under the stated divisibility conditions, and the [parabolic identity](PairEnergy.lean), hold even on the exceptional set. [Arithmetic](Contact.lean) · [Finite sieve](ContactSieve.lean) · [Checks](verify_contact.py)
+
 ## Prime squares in Schemmel's inverse problem
 
 **No prime square is a record for any order $r\ge1$.** This proves [Defant's Conjecture 1 (2015)](https://math.colgate.edu/~integers/p18/p18.pdf#page=8). The [proof](DefantSquare.md) constructs a larger semiprime with no greater cost. Both the [prime interval lemma](DefantPrime.lean) and the [universal theorem](DefantSquare.lean) are proved in Lean. Higher powers were already excluded in the original paper. [Cross-check](verify_defant.py)

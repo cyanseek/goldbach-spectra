@@ -45,3 +45,6 @@ public import SpanGram
 public import RecordPairs
 public import RecordGram
 public import DefantCube
+public import Contact
+public import ContactSieve
+public import PairEnergy

@@ -6,6 +6,10 @@
 
 [两种构造与证明](Seams.md)给出用 OpenAI 新框架的不相交取值窗口计算有序素数对个数的方法。另有一条独立的经典解析证明。对 $q=2^s\ge64$，只用 $q/8$ 个奇本原特征、高度不超过 $4s+44$ 的非平凡零点，可同时恢复所有和不超过 $q/12$ 的**每一对素数**。各特征共有的加法项经投影抵消。[两份](SeamCount.lean) [Lean 证明](QuarterZeros.lean)覆盖有限转换，解析估计和上同调输入另列。[区间核验数据](sector-results.json) · [复现脚本](certify_sector.py)
 
+## 在同一对素数上同时筛选
+
+对几乎所有偶数，同一批中段素数对可以同时满足两个前驱数的奇平方因子限制、四个邻数的筛选，以及两素数乘积减一的平方因子限制。[联合估计](Contact.md)与[三种能量展开式](PairEnergy.md)允许共同的例外集，在 $[X,2X]$ 内至多 $O_A(X/\log^A X)$，其中 $A$ 是任意固定正数。满足文中整除条件时，模 2、3、4 的精确计数律及[抛物线恒等式](PairEnergy.lean)在例外集内也成立。[算术证明](Contact.lean) · [有限筛](ContactSieve.lean) · [重跑检查](verify_contact.py)
+
 ## Schemmel 函数的素数平方问题
 
 **对任意正整数 $r$ 和素数 $p$，$p^2$ 都不是第 $r$ 阶稀疏 Schemmel 纪录。** 这证明了 [Defant 2015 年的猜想 1](https://math.colgate.edu/~integers/p18/p18.pdf#page=8)。[证明](DefantSquare.md)构造一个更大的半素数，其函数值不升。[素数区间引理](DefantPrime.lean)和[全称命题](DefantSquare.lean)均在 Lean 内完成。原文已排除三次及以上幂。[有限独立检查](verify_defant.py)
