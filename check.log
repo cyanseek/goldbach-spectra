@@ -1,8 +1,12 @@
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-1aa7706de0c36b0676bfe13c51fdf0fb8776b82354c1938477e88d93cdbe5b5d  Audit.lean
+77f94d833f8cfff427a7f716635c363294912585084cd38d488254dd3664a8a0  Audit.lean
 989029721767973387ee0d50987ebb64b1812c27f56237d2d98bbeaefb8f6ad9  Capacity.lean
 e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbach.lean
-9c17e46f72576033ce5831dc8bd016cc548e80bd3c6ab196ee733b9e83a119ed  Goldbach.lean
+106916b9de4ffb05318dbbeeb88c3953a2c89ceaaba7bd902de14b037ba54875  Goldbach.lean
+77392c62bf24520303a06fa92bb7e628464762aff1eb1d0da10b9baef142c632  OneSample.lean
+04b4cbd499c5fc120c779647bd34f00d330ed835764bea7e00dd22793607bb39  PowerFilter.lean
+ec4592299b8de46a9c7e613549383f66f5d7a29d790dac442ca8c0b1614a7c95  Profiles.lean
+a9b3736b9aa1c023aac141c4e1023e2188e1873cff328eca0e2d9cb703de13db  Quarter.lean
 'Capacity.monic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.insert_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -14,3 +18,37 @@ e062d8babd7790916eb81dbc2b1a94c7dd067b931a2c410adf96b5bc984272b5  DoubledGoldbac
 'DoubledGoldbach.exact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DoubledGoldbach.stable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DoubledGoldbach.threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.sector_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.exact_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.stable_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.composite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.recognized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quarter.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.remove_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.pairs_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Potential.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSample.log_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSample.trace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSample.query_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSample.alias_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSample.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSample.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSample.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSample.recover_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledGoldbach.remove_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledGoldbach.inverse_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledGoldbach.wave_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledGoldbach.lift_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledGoldbach.corrected_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledGoldbach.one_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledGoldbach.tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledGoldbach.count_of_raw_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

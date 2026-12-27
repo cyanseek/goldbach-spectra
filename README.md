@@ -4,6 +4,18 @@
 
 How much information about binary prime sums survives a smooth cutoff? The finite counting identity here holds separately for each even integer $N\ge4$. A positive lower bound for every $N$ remains open in this work.
 
+## Results and dependencies
+
+| Question | Result | Evidence |
+| --- | --- | --- |
+| Can one set of data recover many sums? | One principal logarithm $\log L(2,\chi)$ per character recovers every ordered pair up to $q/2$ for a power of two $q$. Mean absolute input error $1/(4q^2)$ is allowed. | [Full Lean proof and interval checks](ONE-SAMPLE.md) |
+| Can we restrict to odd primitive characters? | At $q=4m$ a quarter of the characters recover a compact von Mangoldt transform on the first quarter of the period. These are exactly the odd primitive characters for a power of two. | [Finite Lean proof](Quarter.md) |
+| How far up the zero lists do we need to go? | For one even $N$ use actual zeros through $24(\lceil\log_2(2N)\rceil+6)$, local corrections and one midpoint bit. A linear map removes all higher prime powers. | [Analytic proof and interval checks](FiniteHeight.md) · [Lean from the raw error bound](PowerFilter.lean) |
+| What does positive interpolation control? | General labelled tests of fixed mass and fixed zero energy can still realize arbitrary coherent sums with conjugation symmetry. | [Paper argument using the new preprint](PositiveBoundary.md) |
+| How uniform are the summands? | A relative Gram determinant has an explicit first correction for almost all even integers, uniformly through any fixed power of $\log N$. Three values of the regularized potential control two further statistics. | [Analytic proof with exceptional set](Comparison.md) · [Conditional Lean implications](Profiles.md) |
+
+The recovery statements specify different inputs. The prime-pair sets need not be supplied to the algorithms. No computational advantage over a sieve is claimed.
+
 ## Exact counts with room to smooth
 
 Write $R(N)$ for the number of **ordered** prime pairs with sum $N$. Take real weights with $w(p)=1$ for primes up to $N$. For a Dirichlet character modulo $2N$ put

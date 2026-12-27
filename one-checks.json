@@ -1,0 +1,206 @@
+{
+  "python_flint": "0.9.0",
+  "precision_bits": 112,
+  "checks": [
+    {
+      "q": 8,
+      "samples": 4,
+      "max_target": 4,
+      "targets": 5,
+      "decoded_primes": 2,
+      "ordered_pairs": 1,
+      "diagnostics": {
+        "rounded": {
+          "budget_fraction": "[+/- 8.80e-32]",
+          "max_query_error_bound": "[4.29636507637031696226602643670710e-33 +/- 2.67e-66]",
+          "min_margin_lower_bound": "[0.243419266569140418503804803396865 +/- 1.21e-34]"
+        },
+        "coherent": {
+          "budget_fraction": "[0.9960937500000000000000000000000 +/- 8.80e-32]",
+          "max_query_error_bound": "[0.0350189208984375000000000000000043 +/- 2.78e-36]",
+          "min_margin_lower_bound": "[0.208400345670702918503804803396865 +/- 1.21e-34]"
+        },
+        "one_character": {
+          "budget_fraction": "[0.9960937500000000000000000000000 +/- 8.80e-32]",
+          "max_query_error_bound": "[0.0350189208984375000000000000000045 +/- 1.39e-35]",
+          "min_margin_lower_bound": "[0.278438187467577918503804803396865 +/- 1.20e-34]"
+        }
+      }
+    },
+    {
+      "q": 16,
+      "samples": 8,
+      "max_target": 8,
+      "targets": 9,
+      "decoded_primes": 4,
+      "ordered_pairs": 8,
+      "diagnostics": {
+        "rounded": {
+          "budget_fraction": "[+/- 2.59e-31]",
+          "max_query_error_bound": "[1.53613533577600634232879907341478e-32 +/- 1.53e-65]",
+          "min_margin_lower_bound": "[0.155329358900013622329249964631097 +/- 4.82e-34]"
+        },
+        "coherent": {
+          "budget_fraction": "[0.996093750000000000000000000000 +/- 2.44e-31]",
+          "max_query_error_bound": "[0.0476646423339843750000000000000147 +/- 1.48e-35]",
+          "min_margin_lower_bound": "[0.155329358900013622329249964631097 +/- 4.82e-34]"
+        },
+        "one_character": {
+          "budget_fraction": "[0.996093750000000000000000000000 +/- 2.59e-31]",
+          "max_query_error_bound": "[0.0476646423339843750000000000000154 +/- 2.87e-35]",
+          "min_margin_lower_bound": "[0.164084089124622997329249964631097 +/- 4.82e-34]"
+        }
+      }
+    },
+    {
+      "q": 32,
+      "samples": 16,
+      "max_target": 16,
+      "targets": 17,
+      "decoded_primes": 6,
+      "ordered_pairs": 26,
+      "diagnostics": {
+        "rounded": {
+          "budget_fraction": "[+/- 1.05e-30]",
+          "max_query_error_bound": "[6.03327298759797281163385161951422e-32 +/- 1.16e-65]",
+          "min_margin_lower_bound": "[0.128237164458981133388636737348187 +/- 1.84e-34]"
+        },
+        "coherent": {
+          "budget_fraction": "[0.99609375000000000000000000000 +/- 9.98e-31]",
+          "max_query_error_bound": "[0.0547170639038085937500000000000603 +/- 1.78e-35]",
+          "min_margin_lower_bound": "[0.128237164458981133388636737348187 +/- 8.68e-35]"
+        },
+        "one_character": {
+          "budget_fraction": "[0.99609375000000000000000000000 +/- 1.05e-30]",
+          "max_query_error_bound": "[0.0547170639038085937500000000000603 +/- 4.18e-35]",
+          "min_margin_lower_bound": "[0.130425847015133477138636737348187 +/- 1.84e-34]"
+        }
+      }
+    },
+    {
+      "q": 64,
+      "samples": 32,
+      "max_target": 32,
+      "targets": 33,
+      "decoded_primes": 11,
+      "ordered_pairs": 72,
+      "diagnostics": {
+        "rounded": {
+          "budget_fraction": "[+/- 4.38e-30]",
+          "max_query_error_bound": "[3.28932077462026927361570092013937e-31 +/- 3.16e-64]",
+          "min_margin_lower_bound": "[0.125991209609710613651334569009308 +/- 2.32e-34]"
+        },
+        "coherent": {
+          "budget_fraction": "[0.99609375000000000000000000000 +/- 4.17e-30]",
+          "max_query_error_bound": "[0.0584256649017333984375000000003286 +/- 4.84e-35]",
+          "min_margin_lower_bound": "[0.0985887501223994708832300025944462 +/- 4.26e-35]"
+        },
+        "one_character": {
+          "budget_fraction": "[0.99609375000000000000000000000 +/- 4.38e-30]",
+          "max_query_error_bound": "[0.0584256649017333984375000000003289 +/- 3.68e-35]",
+          "min_margin_lower_bound": "[0.127511128051483074588834569009308 +/- 2.32e-34]"
+        }
+      }
+    },
+    {
+      "q": 128,
+      "samples": 64,
+      "max_target": 64,
+      "targets": 65,
+      "decoded_primes": 18,
+      "ordered_pairs": 207,
+      "diagnostics": {
+        "rounded": {
+          "budget_fraction": "[+/- 1.90e-29]",
+          "max_query_error_bound": "[1.47531812930124856626172607017795e-30 +/- 2.24e-63]",
+          "min_margin_lower_bound": "[0.125247283057171437259667931301137 +/- 3.93e-34]"
+        },
+        "coherent": {
+          "budget_fraction": "[0.9960937500000000000000000000 +/- 1.81e-29]",
+          "max_query_error_bound": "[0.0603255629539489746093750000014331 +/- 3.27e-35]",
+          "min_margin_lower_bound": "[0.125247283057171437259667931301137 +/- 3.93e-34]"
+        },
+        "one_character": {
+          "budget_fraction": "[0.9960937500000000000000000000 +/- 1.90e-29]",
+          "max_query_error_bound": "[0.0603255629539489746093750000014332 +/- 4.34e-35]",
+          "min_margin_lower_bound": "[0.125627262667614552494042931301137 +/- 3.93e-34]"
+        }
+      }
+    },
+    {
+      "q": 256,
+      "samples": 128,
+      "max_target": 128,
+      "targets": 129,
+      "decoded_primes": 31,
+      "ordered_pairs": 608,
+      "diagnostics": {
+        "rounded": {
+          "budget_fraction": "[+/- 7.80e-29]",
+          "max_query_error_bound": "[7.62207989637797878669559582566272e-30 +/- 2.37e-63]",
+          "min_margin_lower_bound": "[0.125009227898266995722517965423276 +/- 1.25e-34]"
+        },
+        "coherent": {
+          "budget_fraction": "[0.9960937500000000000000000000 +/- 7.50e-29]",
+          "max_query_error_bound": "[0.0612869113683700561523437500076221 +/- 1.56e-35]",
+          "min_margin_lower_bound": "[0.125009227898266995722517965423276 +/- 1.73e-34]"
+        },
+        "one_character": {
+          "budget_fraction": "[0.9960937500000000000000000000 +/- 7.80e-29]",
+          "max_query_error_bound": "[0.0612869113683700561523437500076221 +/- 1.56e-35]",
+          "min_margin_lower_bound": "[0.125043426063206876093611715423276 +/- 1.25e-34]"
+        }
+      }
+    },
+    {
+      "q": 512,
+      "samples": 256,
+      "max_target": 256,
+      "targets": 257,
+      "decoded_primes": 54,
+      "ordered_pairs": 1803,
+      "diagnostics": {
+        "rounded": {
+          "budget_fraction": "[+/- 3.28e-28]",
+          "max_query_error_bound": "[4.20362694941623350600360284392930e-29 +/- 3.57e-62]",
+          "min_margin_lower_bound": "[0.125001287907920796537523580221476 +/- 5.12e-35]"
+        },
+        "coherent": {
+          "budget_fraction": "[0.996093750000000000000000000 +/- 3.15e-28]",
+          "max_query_error_bound": "[0.0617704354226589202880859375366725 +/- 4.95e-35]",
+          "min_margin_lower_bound": "[0.125001287907920796537523580221478 +/- 1.70e-34]"
+        },
+        "one_character": {
+          "budget_fraction": "[0.996093750000000000000000000 +/- 3.28e-28]",
+          "max_query_error_bound": "[0.0617704354226589202880859375366725 +/- 3.74e-35]",
+          "min_margin_lower_bound": "[0.125009837449155766630297017721476 +/- 5.12e-35]"
+        }
+      }
+    },
+    {
+      "q": 1024,
+      "samples": 512,
+      "max_target": 512,
+      "targets": 513,
+      "decoded_primes": 97,
+      "ordered_pairs": 5558,
+      "diagnostics": {
+        "rounded": {
+          "budget_fraction": "[+/- 1.33e-27]",
+          "max_query_error_bound": "[2.69858472464826323135620435497427e-28 +/- 9.0e-64]",
+          "min_margin_lower_bound": "[0.125000738587889323378811621605728 +/- 2.93e-34]"
+        },
+        "coherent": {
+          "budget_fraction": "[0.99609375000000000000000000 +/- 1.28e-27]",
+          "max_query_error_bound": "[0.0620129099115729331970214845169263 +/- 4.47e-35]",
+          "min_margin_lower_bound": "[0.125000738587889323378811621605726 +/- 2.55e-35]"
+        },
+        "one_character": {
+          "budget_fraction": "[0.99609375000000000000000000 +/- 1.33e-27]",
+          "max_query_error_bound": "[0.0620129099115729331970214845169263 +/- 3.26e-35]",
+          "min_margin_lower_bound": "[0.125002875973198065902004980980728 +/- 2.93e-34]"
+        }
+      }
+    }
+  ]
+}
