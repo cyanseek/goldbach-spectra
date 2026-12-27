@@ -8,6 +8,10 @@ How much information about binary prime sums survives a smooth cutoff? The finit
 
 [The two constructions and their proofs](Seams.md) extract the ordered representation count from disjoint arithmetic windows in the new OpenAI framework. Independently, for $q=2^s\ge64$, the nontrivial zeros through height $4s+44$ of just $q/8$ odd primitive characters recover **every pair** for all sums up to $q/12$. A common additive term disappears under projection. The [Lean](SeamCount.lean) [proofs](QuarterZeros.lean) handle the finite transfer, with the analytic estimates and cohomology inputs identified separately. [Interval certificates](sector-results.json) · [Reproduce](certify_sector.py)
 
+## Prime squares in Schemmel's inverse problem
+
+**No prime square is a record for any order $r\ge1$.** This proves [Defant's Conjecture 1 (2015)](https://math.colgate.edu/`integers/p18/p18.pdf#page=8). The [proof](DefantSquare.md) constructs a larger semiprime with no greater cost. Both the [prime interval lemma](DefantPrime.lean) and the [universal theorem](DefantSquare.lean) are proved in Lean. Higher powers were already excluded in the original paper. [Cross-check](verify_defant.py)
+
 ## A negative answer to a sum-product question
 
 Can $x+y$ and $xy$ both be sparsely totient? **No.** This answers [Das, Eyyunni and Patil, Question 8](https://arxiv.org/pdf/1907.09923#page=20) for their full set $N_1$. The [complete Lean proof](SumProduct.lean) gives a stronger obstruction for any two records. The key quantity $xy/\operatorname{rad}(xy)$ would have to be both below 2310 and at least 2310. [Proof in five sections](SumProduct.md) · [Independent finite checks](verify_sum_product.py)

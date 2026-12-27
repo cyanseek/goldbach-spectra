@@ -28,3 +28,6 @@ public import SumProduct
 public import ThirdWindow
 public import SeamCount
 public import QuarterZeros
+public import Defant
+public import DefantPrime
+public import DefantSquare
